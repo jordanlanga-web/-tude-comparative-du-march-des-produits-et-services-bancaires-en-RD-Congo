@@ -1,0 +1,16 @@
+﻿source_feuille,source_ligne,banque,banque_brut,banque_alias_reconnu,cheques_prix_montant,cheques_prix_devise,cheques_raw,op_prix_montant,op_prix_devise,op_raw
+CHEQUES & OP,4,TMB,Trust Merchant Bank (TMB),True,20.0,CDF,Carnet de chèques (20 feuillets) : 57 000 CDF + TVA,20.0,CDF,Carnet d’ordres de paiement (20 ordres) : 42 750 CDF + TVA ; OP guichet : 2 850 CDF + TVA. 
+CHEQUES & OP,5,BGFI Bank,BGFI Bank,True,20.0,USD,Carnet de chèques (20 feuillets) : 40 USD + TVA,,,
+CHEQUES & OP,6,Access Bank,Access Bank,True,20.0,USD,Carnet de chèques : 20 USD + TVA (20 feuillets) ; 40 USD + TVA (40 feuillets),,,
+CHEQUES & OP,7,Afriland First Bank,Afriland First Bank (FirstBank),True,40.0,USD,Carnet de chèques : 40 USD + TVA (25 feuillets) ; Chèque guichet : 10 USD + TVA,50.0,USD,Carnet d’ordres de paiement : 50 USD + TVA ; OP guichet : 10 USD + TVA.
+CHEQUES & OP,8,Rawbank,Rawbank,True,25.0,USD,Carnet de chèques (25 feuillets) : 35 USD + TVA,20.0,USD,Carnet d’ordres de paiement : 50 USD ; OP de passage : 20 USD par OP ; Frais de traitement (guichet) par OP : 2 USD. Destruction du carnet non retiré sous 3 mois : 15 USD.
+CHEQUES & OP,9,BOA,Bank of Africa (BOA),True,25.0,CDF,Carnets de chèques : 54 000 CDF (25 feuillets) / 108 000 CDF (50 feuillets),,,
+CHEQUES & OP,10,UBA,UBA,True,25.0,USD,Carnets de chèques : 34 USD (25 feuillets) / 64 USD (50 feuillets),,,
+CHEQUES & OP,11,Sofibanque,Sofibanque,True,62500.0,CDF,Carnets de chèques : 62 500 CDF + TVA (25 feuillets) ; 25 EUR + TVA (25 feuillets),75000.0,CDF,Carnet d’ordres de virement : 75 000 CDF + TVA (ou 30 USD/30 EUR + TVA). Pas d’OP guichet ou de passage mentionné.
+CHEQUES & OP,12,Solidaire Banque,Solidaire Banque,True,20.0,USD,Carnet de chèques (20 feuillets) : 35 USD + TVA,,,
+CHEQUES & OP,13,Equity BCDC,Equity BCDC,True,20.0,USD,"20 $ + TVA, 40$+ TVA pour 25 et 50 feuillets",,,
+CHEQUES & OP,14,First Bank DRC,First Bank,True,40.0,USD, 40$+TVA pour 20 feuillets,50.0,USD,"Carnet d'ordre de paiement: 50$ + TVA
+Ordre de paiement guichet: 10$+ TVA"
+CHEQUES & OP,15,Ecobank,Ecobank,True,20.0,USD,20$pour 25 feuillets,,,
+CHEQUES & OP,16,CRDB Bank,CRDB Bank,True,25.0,USD,35$ pour 25 feuillets,,,
+CHEQUES & OP,17,Afriland First Bank,Afriland First Bank ,True,20.0,USD,"20 $ + TVA, 40$+ TVA",25.0,,25 et 50

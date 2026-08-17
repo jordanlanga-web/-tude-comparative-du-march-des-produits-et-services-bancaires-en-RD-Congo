@@ -1,0 +1,111 @@
+﻿source_feuille,source_ligne,banque,banque_brut,banque_alias_reconnu,nom_carte,origine,type_carte,prix_montant,prix_devise,prix_statut,prix_devise_ambigue,prix_raw,frais_atm_pct_min,frais_atm_pct_max,frais_atm_montant_fixe,frais_atm_devise_fixe,frais_atm_raw,compte_lie,devise_raw
+CARTES BANCAIRES,2,Access Bank,Access Bank,True,Solution,Locale,Débit,15.0,USD,exact,False,15 $,0.5,0.5,,,"0,5% du montant",Compte bancaire,"USD,CDF"
+CARTES BANCAIRES,3,Access Bank,Access Bank,True,Mbote,Locale,Débit,0.0,,gratuit,True,Gratuit,0.5,0.5,,,"0,5% du montant",Compte bancaire,"USD,CDF"
+CARTES BANCAIRES,4,Access Bank,Access Bank,True,Visa Classique,Internationale,Débit,25.0,USD,exact_hors_ou_avec_tva,False,25$+4$ TVA  ,3.0,3.0,3.0,USD,3% du montant+3$+ TVA,Compte bancaire,USD
+CARTES BANCAIRES,5,Afriland First Bank,Afriland ,True,Offre monétique suspendue,,Débit,,,vide,False,,,,,,,,
+CARTES BANCAIRES,6,BGFI Bank,BGFI Bank,True,Carte salaire,Locale,Débit,5.0,USD,exact,False,5$,,,,,Dépend du montant,Compte bancaire,"CDF,USD"
+CARTES BANCAIRES,7,BGFI Bank,BGFI Bank,True,Visa Classique,Internationale,Débit,35.0,USD,exact_hors_ou_avec_tva,False,35 USD (30 USD + TVA),0.5,0.5,,,"0,5% du montant (Hors taxe) au distributeur",Compte bancaire,USD
+CARTES BANCAIRES,8,BGFI Bank,BGFI Bank,True,Visa Gold,Internationale,Débit,87.0,USD,exact_hors_ou_avec_tva,False,87 USD (75 USD + TVA),0.5,0.5,,,"0,5% du montant (Hors taxe) au distributeur",Compte bancaire,USD
+CARTES BANCAIRES,9,BGFI Bank,BGFI Bank,True,Visa Platinum,Internationale,Débit,116.0,USD,exact_hors_ou_avec_tva,False,116 USD (100 USD + TVA),0.5,0.5,,,"0,5% du montant (Hors taxe) au distributeur",Compte bancaire,USD
+CARTES BANCAIRES,10,BGFI Bank,BGFI Bank,True,Visa Business,Internationale,Débit,112.0,USD,exact,False,112$,0.5,0.5,,,"0,5% du montant (Hors taxe) au distributeur",Compte bancaire,USD
+CARTES BANCAIRES,11,BGFI Bank,BGFI Bank,True,Visa Okapi,Internationale,Carte prepayée,20.0,USD,exact,False,20$,1.0,1.0,,,1% du montant ( HT),Wallet,USD
+CARTES BANCAIRES,12,BOA,BOA,True,SESAME TURQUOISE,Locale,Débit,15.0,USD,exact,True,15$,0.5,3.0,,,"Retrait DAB BOA : 0,5%; Retrait DAB international 3%; Retrait hors DAB de la banque :  2%",Compte bancaire,CDF
+CARTES BANCAIRES,13,BOA,BOA,True,SESAME MAUVE,Locale,Débit,15.0,USD,exact,True,15$,0.5,3.0,,,"Retrait DAB BOA : 0,5%; Retrait DAB international 3%; Retrait hors DAB de la banque :  2%",Compte bancaire,CDF
+CARTES BANCAIRES,14,BOA,BOA,True,Visa Elite,Internationale,Débit,25.0,USD,exact,False,25$,0.5,3.0,,,"Retrait DAB BOA : 0,5%; Retrait DAB international 3%; Retrait hors DAB de la banque :  2%",Compte bancaire,USD
+CARTES BANCAIRES,15,BOA,BOA,True,VISA Classique (VISA BLEUE),Internationale,Débit,75.0,USD,exact,False,75$,0.5,3.0,,,"Retrait DAB BOA : 0,5%; Retrait DAB international 3%; Retrait hors DAB de la banque :  2%",Compte bancaire,USD
+CARTES BANCAIRES,16,BOA,BOA,True,VISA Gold,Internationale,Débit,116.0,USD,exact,False,116$,0.5,3.0,,,"Retrait DAB BOA : 0,5%; Retrait DAB international 3%; Retrait hors DAB de la banque :  2%",Compte bancaire,USD
+CARTES BANCAIRES,17,BOA,BOA,True,VISA Platinum,Internationale,Débit,58.0,USD,exact,False,58$,0.5,3.0,,,"Retrait DAB BOA : 0,5%; Retrait DAB international 3%; Retrait hors DAB de la banque :  2%",Compte bancaire,USD
+CARTES BANCAIRES,18,BOA,BOA,True,Visa Verte,Internationale,Carte prepayée,67500.0,CDF,exact,True,67 500 CDF,2.0,2.0,,,2% minimum ,Wallet,USD
+CARTES BANCAIRES,19,CRDB Bank,CRDB Bank,True,Tembo Local,Locale,Débit,12.0,USD,exact,True,12$,,,,,,Compte bancaire,CDF
+CARTES BANCAIRES,20,CRDB Bank,CRDB Bank,True,Visa classique,Internationale,Débit,36.0,USD,exact,False,36$,,,,,,Compte bancaire,USD
+CARTES BANCAIRES,21,CRDB Bank,CRDB Bank,True,Visa Gold,Internationale,Débit,58.0,USD,exact,False,58$,,,,,,Compte bancaire,USD
+CARTES BANCAIRES,22,Ecobank,ECOBANK,True,Visa Gold,Internationale,Débit,50.0,USD,exact,False,50 $+TVA,,,,,2 premiers retraits gratuits ,Compte bancaire,USD
+CARTES BANCAIRES,23,Ecobank,ECOBANK,True,Visa Classic,Internationale,Débit,25.0,USD,exact,False,25$+ TVA,,,,,2 premiers retraits gratuits ,Compte bancaire,USD
+CARTES BANCAIRES,24,Ecobank,ECOBANK,True,Visa Platinium,Internationale,Débit,100.0,USD,exact,False,100$ +TVA,,,,,2 premiers retraits gratuits ,Compte bancaire,USD
+CARTES BANCAIRES,25,Ecobank,ECOBANK,True,AZUR,Locale,Débit,10.0,USD,exact,False,10$+TVA,,,,,2 premiers retraits gratuits ,Compte bancaire,USD
+CARTES BANCAIRES,26,Ecobank,ECOBANK,True,Mastercard Standard,Internationale,Débit,15.0,USD,exact,False,15$+TVA,,,,,2 premiers retraits gratuits ,Compte bancaire,USD
+CARTES BANCAIRES,27,Ecobank,ECOBANK,True,Mastercard Gold,Internationale,Débit,50.0,USD,exact,False,50$+TVA,,,,,2 premiers retraits gratuits ,Compte bancaire,USD
+CARTES BANCAIRES,28,Ecobank,ECOBANK,True,Mastercard Platinum,Internationale,Débit,100.0,USD,exact,False,100$+TVA,,,,,2 premiers retraits gratuits ,Compte bancaire,USD
+CARTES BANCAIRES,29,Ecobank,ECOBANK,True,Visa Cash express,Internationale,Carte prepayée,15.0,USD,exact,False,15$ +TVA,,,,,,Wallet,USD
+CARTES BANCAIRES,30,Ecobank,ECOBANK,True,MX Mobile Xpress,Internationale,Carte prepayée,20.0,USD,exact,False,20$+TVA,,,,,,Wallet,USD
+CARTES BANCAIRES,31,Ecobank,ECOBANK,True,Visa business,Internationale,Carte prepayée,,,vide,False,,,,,,,Wallet,USD
+CARTES BANCAIRES,32,Ecobank,ECOBANK,True,Carte Virtuelle VISA,Internationale,Carte prepayée,,,vide,False,,,,,,,Wallet,USD
+CARTES BANCAIRES,33,Equity BCDC,EQUITY BCDC,True,Procard débit,Locale,Débit,6.8,USD,exact,False,"6,8$",0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,"USD,CDF"
+CARTES BANCAIRES,34,Equity BCDC,EQUITY BCDC,True,Visa classique,Internationale,Débit,34.0,USD,exact,False,34$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,35,Equity BCDC,EQUITY BCDC,True,Visa Gold,Internationale,Débit,75.0,USD,exact,False,75$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,36,Equity BCDC,EQUITY BCDC,True,Visa Premium,Internationale,Débit,50.0,USD,exact,False,50$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,37,Equity BCDC,EQUITY BCDC,True,Visa Infinite,Internationale,Débit,300.0,USD,exact,False,300$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,38,Equity BCDC,EQUITY BCDC,True,Visa Platinum,Internationale,Débit,150.0,USD,exact,False,150$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,39,Equity BCDC,EQUITY BCDC,True,Visa Business,Internationale,Débit,50.0,USD,exact,False,50$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,40,Equity BCDC,EQUITY BCDC,True,Mastercard débit,Internationale,Débit,30.0,USD,exact,False,30$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,41,Equity BCDC,EQUITY BCDC,True,Procard Karibu,Locale,Débit,20.0,USD,exact,False,20$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,"USD,CDF"
+CARTES BANCAIRES,42,Equity BCDC,EQUITY BCDC,True,Procard Dépôt,Locale,Débit,20.0,USD,exact,False,20$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,"USD,CDF"
+CARTES BANCAIRES,43,Equity BCDC,EQUITY BCDC,True,Mastercard World Elite,Internationale,Débit,350.0,USD,exact,False,350$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(minimum 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,44,Equity BCDC,EQUITY BCDC,True,China Union Pay (UPI),Internationale,Carte prepayée,30.0,USD,exact,False,30$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(min 5$) autre ATM",Wallet,RMB
+CARTES BANCAIRES,45,Equity BCDC,EQUITY BCDC,True,Mastercard Credit,Internationale,Crédit,50.0,USD,exact,False,50$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(min 5$) autre ATM",Compte bancaire,USD
+CARTES BANCAIRES,46,Equity BCDC,EQUITY BCDC,True,Mastercard prépayée,Internationale,Carte prepayée,20.0,USD,exact,False,20$,0.75,3.0,5.0,USD,"0,75% ATM de la Banque, 3%(min 5$) autre ATM",Wallet,USD
+CARTES BANCAIRES,47,First Bank DRC,FIRST BANK DRC,True,Prestige,Locale,Débit,20.0,USD,exact,False,20$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,"USD,CDF"
+CARTES BANCAIRES,48,First Bank DRC,FIRST BANK DRC,True,Confort,Locale,Débit,15.0,USD,exact,False,15$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,"USD,CDF"
+CARTES BANCAIRES,49,First Bank DRC,FIRST BANK DRC,True,Mosolo,Locale,Débit,5.8,USD,exact,True,"5,8$",0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,CDF
+CARTES BANCAIRES,50,First Bank DRC,FIRST BANK DRC,True,Suprême,Locale,Débit,30.0,USD,exact,False,30$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,"USD,CDF"
+CARTES BANCAIRES,51,First Bank DRC,FIRST BANK DRC,True,Mastercard Classique,Internationale,Crédit,35.0,USD,exact,False,35$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,USD
+CARTES BANCAIRES,52,First Bank DRC,FIRST BANK DRC,True,Mastercard Gold,Internationale,Crédit,50.0,USD,exact,False,50$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,USD
+CARTES BANCAIRES,53,First Bank DRC,FIRST BANK DRC,True,Mastercard Platinium,Internationale,Crédit,150.0,USD,exact,False,150$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,USD
+CARTES BANCAIRES,54,First Bank DRC,FIRST BANK DRC,True,Visa Classique,Internationale,Débit,30.0,USD,exact,False,30$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,USD
+CARTES BANCAIRES,55,First Bank DRC,FIRST BANK DRC,True,Visa Gold,Internationale,Débit,50.0,USD,exact,False,50$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,USD
+CARTES BANCAIRES,56,First Bank DRC,FIRST BANK DRC,True,Visa Platinium,Internationale,Débit,115.0,USD,exact,False,115$,0.25,3.0,1.0,USD,"0,25 % avec un minimum de 1$ +TVA (ATM de la banque),3% avec un minimum de 3$+TVA",Compte bancaire,USD
+CARTES BANCAIRES,57,Rawbank,Rawbank,True,Carte de Fidélité CDF,Carte locale,Débit,10.0,USD,exact,False,10$ ou equivalent en CDF au taux du jour,,,,,Gratuit,Compte bancaire,
+CARTES BANCAIRES,58,Rawbank,Rawbank,True,Carte de Fidélité USD,Carte locale,Débit,20.0,USD,exact,False,20$,0.4,1.0,1.0,USD,"0,4% min 1 USD (ATM Rwabank), 1% min 1,75 USD (Multipay)",Compte bancaire,"USD, CDF"
+CARTES BANCAIRES,59,Rawbank,Rawbank,True,VISA CDF,Carte locale,Débit,15.0,USD,exact,True,15$ ou equivalent en CDF au taux du jour,0.5,0.5,1.0,USD,"0,5% min 1 USD",Compte bancaire,CDF
+CARTES BANCAIRES,60,Rawbank,Rawbank,True,Visa ACADEMIA,Internationale,Débit,15.0,USD,exact,False,15 $,,,,,Gratuit,Compte bancaire,USD
+CARTES BANCAIRES,61,Rawbank,Rawbank,True,Visa Classic,Internationale,Débit,25.0,USD,exact,False,25 $,0.75,3.0,1.0,USD,"0,75% min 1 USD ( ATM Rawbank); 3% min 5 USD ( ATM Multipay)",Compte bancaire,USD
+CARTES BANCAIRES,62,Rawbank,Rawbank,True,VISA GOLD,Internationale,Débit,100.0,USD,exact,False,100 $,0.75,3.0,1.0,USD,"0,75% min 1 USD ( ATM Rawbank); 3% min 5 USD ( ATM Multipay)",Compte bancaire,USD
+CARTES BANCAIRES,63,Rawbank,Rawbank,True,Visa Lady‘s First,Internationale,Débit,100.0,USD,exact,False,100 $,0.75,3.0,1.0,USD,"0,75% min 1 USD ( ATM Rawbank); 3% min 5 USD ( ATM Multipay)",Compte bancaire,USD
+CARTES BANCAIRES,64,Rawbank,Rawbank,True,VISA PLATINIUM,Internationale,Débit,150.0,USD,exact,False,150 $,0.75,3.0,1.0,USD,"0,75% min 1 USD ( ATM Rawbank); 3% min 5 USD ( ATM Multipay)",Compte bancaire,USD
+CARTES BANCAIRES,65,Rawbank,Rawbank,True,VISA INFINITE,Internationale,Débit,350.0,USD,exact,False,350 $,0.75,3.0,1.0,USD,"0,75% min 1 USD ( ATM Rawbank); 3% min 5 USD ( ATM autre banque )",Compte bancaire,USD
+CARTES BANCAIRES,66,Rawbank,Rawbank,True,VISA EURO,Internationale,Débit,75.0,EUR,exact,True,75 EUR,0.5,3.0,1.0,EUR,"0,5% min 1 EUR (ATM Rawbank); 3% min 5 EUR ( ATM autre banque)",Compte bancaire,USD
+CARTES BANCAIRES,67,Rawbank,Rawbank,True,UPI CNY,Internationale,Débit,200.0,,exact,True,200 CNY,0.75,1.5,,,"0,75% min 150 CNY ( Rawbank) ; 1,5% min 35 CNY ( Autre banque)",Compte bancaire,USD
+CARTES BANCAIRES,68,Rawbank,Rawbank,True,Mastercard Standard,Internationale,Crédit,49.0,USD,exact,False,49 $,3.0,3.0,,,3% USD 10 min USD,Compte bancaire,USD
+CARTES BANCAIRES,69,Rawbank,Rawbank,True,Mastercard Platinum,Internationale,Crédit,175.0,USD,exact,False,175$,3.0,3.0,,,3% USD 10 min USD,Compte bancaire,USD
+CARTES BANCAIRES,70,Rawbank,Rawbank,True,Mastercard Titanium,Internationale,Crédit,100.0,USD,exact,False,100 $,3.0,3.0,,,3% USD 10 min USD,Compte bancaire,USD
+CARTES BANCAIRES,71,Rawbank,Rawbank,True,Maximus Titanium (Mastercard),Internationale,Crédit,100.0,USD,exact,False,100$ ,3.0,3.0,,,3% USD 10 min USD,Compte bancaire,USD
+CARTES BANCAIRES,72,Rawbank,Rawbank,True,Maximus LF (Mastercard),Internationale,Crédit,100.0,USD,exact,False,100$ ,3.0,3.0,,,3% USD 10 min USD,Compte bancaire,USD
+CARTES BANCAIRES,73,Rawbank,Rawbank,True,China Card,Internationale,Carte prepayée,36.52,USD,exact,False,"36,52$ ",0.75,0.75,3.15,USD,"0,75% min 3,15 USD",Wallet,USD
+CARTES BANCAIRES,74,Rawbank,Rawbank,True,Mastercard Travellers,Internationale,Carte prepayée,75.0,USD,exact,False,75 $,5.0,5.0,10.0,USD,5% min10 USD,Wallet,USD
+CARTES BANCAIRES,75,Rawbank,Rawbank,True,CARTE VIRTUELLE (Mastercard),Internationale,Carte prepayée,10.0,USD,exact,False,10$,,,,,,Wallet,USD
+CARTES BANCAIRES,76,Sofibanque,SOFIBANQUE,True,Carte locale,Carte locale,Débit,0.0,,gratuit,True,Gratuit,1.0,1.5,,,"1% du montant ( HT), 1,5% (min. 5) ATM autre banque ",Compte bancaire,USD/CDF
+CARTES BANCAIRES,77,Sofibanque,SOFIBANQUE,True,Visa classique,Internationale,Débit,35.0,USD,exact,False,35 $,1.0,1.5,,,"1% du montant ( HT), 1,5% (min. 5) ATM autre banque ",Compte bancaire,USD
+CARTES BANCAIRES,78,Sofibanque,SOFIBANQUE,True,Visa Infinite,Internationale,Débit,600.0,USD,exact,False,600$,1.0,1.5,,,"1% du montant ( HT), 1,5% (min. 5) ATM autre banque ",Compte bancaire,USD
+CARTES BANCAIRES,79,Sofibanque,SOFIBANQUE,True,visa gold,Internationale,Débit,200.0,USD,exact,False,200$,1.0,1.5,,,"1% du montant ( HT), 1,5% (min. 5) ATM autre banque ",Compte bancaire,USD
+CARTES BANCAIRES,80,Sofibanque,SOFIBANQUE,True,Mastercard Soficash,Internationale,Débit,20.0,USD,exact,False,20$,1.0,1.5,,,"1% du montant ( HT), 1,5% (min. 5) ATM autre banque ",Compte bancaire,USD
+CARTES BANCAIRES,81,Sofibanque,SOFIBANQUE,True,Mastercard Titanium,Internationale,Crédit,150.0,USD,exact,False,150$,4.0,4.0,,,"3,5 (min. 10) : Sofibanque ; 4% (min. 10) autres banques ",Compte bancaire,USD
+CARTES BANCAIRES,82,Sofibanque,SOFIBANQUE,True,Mastercard Platinum,Internationale,Crédit,300.0,USD,exact,False,300$,4.0,4.0,,,"3,5 (min. 10) : Sofibanque ; 4% (min. 10) autres banques ",Compte bancaire,USD
+CARTES BANCAIRES,83,Sofibanque,SOFIBANQUE,True,Mastercard World,Internationale,Crédit,300.0,USD,exact,False,300$,4.0,4.0,,,"3,5 (min. 10) : Sofibanque ; 4% (min. 10) autres banques ",Compte bancaire,USD
+CARTES BANCAIRES,84,Sofibanque,SOFIBANQUE,True,Carte Prépayée Sofibanque Mastercard,Internationale,Carte prepayée,25.0,USD,exact,False,25$,2.0,2.0,,,2 % (min. 5),Wallet,USD
+CARTES BANCAIRES,85,Sofibanque,SOFIBANQUE,True,Mastercard Websurfer,Internationale,Carte prepayée,15.0,USD,exact,False,15$,3.0,3.0,,,3 % (min. 5),Wallet,USD
+CARTES BANCAIRES,86,Solidaire Banque,Solidaire Banque ,True,Carte platinum,Internationale,Débit,100.0,USD,exact,False,100$,,,,,,Compte bancaire,USD
+CARTES BANCAIRES,87,Solidaire Banque,Solidaire Banque ,True,Visa clasic,Internationale,Débit,,,vide,False,,,,,,,Compte bancaire,USD
+CARTES BANCAIRES,88,Solidaire Banque,Solidaire Banque ,True,,,,,,vide,False,,,,,,,,
+CARTES BANCAIRES,89,Solidaire Banque,Solidaire Banque ,True,Carte Visa Bomoko,Internationale,Débit,,,vide,False,,,,,,,Carte prepayée,USD
+CARTES BANCAIRES,90,Solidaire Banque,Solidaire Banque ,True,Infinite,Internationale,Débit,250.0,USD,exact,False, 250$,,,,,,Compte bancaire,USD
+CARTES BANCAIRES,91,TMB,TMB,True,Visa classic,Internationale,Débit,42750.0,CDF,exact,True,42.750 CDF,1.0,2.5,,,"Gratuit pour la banque, Autres ATM en RDC; 1% min 8.550, DAB international : 2,5% min 25.880",Compte bancaire,USD
+CARTES BANCAIRES,92,TMB,TMB,True,Mastercard EUR,Internationale,Débit,67000.0,CDF,exact,True,67.000 CDF,1.0,2.5,,,"Gratuit pour la banque, Autres ATM en RDC; 1% min 12.940, DAB international : 2,5% min 17.100",Compte bancaire,EUR
+CARTES BANCAIRES,93,TMB,TMB,True,Visa débit,Internationale,Débit,51250.0,CDF,exact,True,51.250 CDF,1.0,1.0,10250.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1%min 10 250 CDF",Compte bancaire,USD
+CARTES BANCAIRES,94,TMB,TMB,True,Mastercard platinum,Internationale,Débit,51300.0,CDF,exact,True,51.300 CDF,1.0,1.0,10250.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1%min 10 250 CDF",Compte bancaire,USD
+CARTES BANCAIRES,95,TMB,TMB,True,Visa debit gold Shebamilles,Internationale,Débit,102500.0,CDF,exact,True,102 500 CDF,1.0,1.0,15375.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1%min 15 375 CDF",Compte bancaire,USD
+CARTES BANCAIRES,96,TMB,TMB,True,Visa Infinite,Internationale,Crédit,615000.0,,exact,True,615.000,1.5,3.0,22645.0,CDF,"Gratuit pour la banque, min 1,5% min 1,5% min 22.645  CDF, DAB International : 3% min 28.500",Compte bancaire,USD
+CARTES BANCAIRES,97,TMB,TMB,True,Mastercard classic,Internationale,Crédit,129400.0,CDF,exact,True,129.400 CDF,1.5,3.0,24260.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1,5% min 24.260 CDF, DAB international : 3% min 32.350 CDF",Compte bancaire,EUR
+CARTES BANCAIRES,98,TMB,TMB,True,Visa classic,Internationale,Crédit,113225.0,CDF,exact,True,113.225 CDF,1.5,3.0,22645.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1,5% min 1,5% min 22.645  CDF, DAB International : 3% min 28.500",Compte bancaire,USD
+CARTES BANCAIRES,99,TMB,TMB,True,Visa Gold,Internationale,Crédit,285000.0,CDF,exact,True,285.000 CDF,1.5,3.0,22645.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1,5% min 1,5% min 22.645  CDF, DAB International : 3% min 28.501",Compte bancaire,USD
+CARTES BANCAIRES,100,TMB,TMB,True,Mastercard Gold,Internationale,Crédit,285000.0,CDF,exact,True,285.000 CDF,1.5,3.0,22645.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1,5% min 1,5% min 22.645  CDF, DAB International : 3% min 28.502",Compte bancaire,USD
+CARTES BANCAIRES,101,TMB,TMB,True,Visa platinum,Internationale,Crédit,512500.0,CDF,exact,True,512.500 CDF,1.5,3.0,22645.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1,5% min 1,5% min 22.645  CDF, DAB International : 3% min 28.503",Compte bancaire,USD
+CARTES BANCAIRES,102,TMB,TMB,True,Mastercard platinum,Internationale,Crédit,512500.0,CDF,exact,True,512.500 CDF,1.5,3.0,22645.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1,5% min 1,5% min 22.645  CDF, DAB International : 3% min 28.504",Compte bancaire,USD
+CARTES BANCAIRES,103,TMB,TMB,True,Mastercard World,Internationale,Crédit,615000.0,CDF,exact,True,615.000 CDF,1.5,3.0,22645.0,CDF,"Gratuit pour la banque, Autres ATM  en RDC : 1,5% min 1,5% min 22.645  CDF, DAB International : 3% min 28.505",Compte bancaire,USD
+CARTES BANCAIRES,104,TMB,TMB,True,Visa débit Pepele Mobile,Internationale,Carte prepayée,51250.0,CDF,exact,True,51.250 CDF,1.0,2.5,,,"Autres banques RDC: 1% min 14.250, International : 2,5% min 28.500",Wallet,USD
+CARTES BANCAIRES,105,TMB,TMB,True,Visa prépayée,Internationale,Carte prepayée,51250.0,CDF,exact,True,51.250 CDF,1.0,2.5,,,"Autres banques RDC: 1% min 14.250, International : 2,5% min 28.501",Wallet,USD
+CARTES BANCAIRES,106,TMB,TMB,True,Carte locale,Carte locale,Débit,0.0,,gratuit,True,Gratuit,,,,,,Compte bancaire,CDF
+CARTES BANCAIRES,107,UBA,UBA,True,Visa Classique,Internationale,Débit,25.0,USD,exact,False,25$,1.0,1.0,,, 1%+ TVA,Compte bancaire,USD/CDF
+CARTES BANCAIRES,108,UBA,UBA,True,Mosolo,Carte locale,Débit,18000.0,CDF,exact,False,18000 CDF,,,,,,Compte bancaire,CDF
+CARTES BANCAIRES,109,UBA,UBA,True,Visa prépayée,Internationale,Carte prepayée,20.0,USD,exact,False,20 $,1.0,1.0,,, 1%+ TVA,Carte prepayée,USD
+CARTES BANCAIRES,110,UBA,UBA,True,Mastercard,Internationale,Carte prepayée,100.0,USD,exact,False,100$,,,,,,Compte bancaire,USD
+CARTES BANCAIRES,111,UBA,UBA,True,Mastercard,Internationale,Débit,25.0,USD,exact,False,25$,,,,,,Compte bancaire,USD

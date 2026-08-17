@@ -1,0 +1,115 @@
+﻿banque,nom_pack,cible,cout_raw,produits,cartes,digital,credits,assurances,avantages,description_brute,cout_mensuel_montant,cout_mensuel_devise,source_feuille
+Rawbank,Pack Eco,"particuliers (entrée de gamme, mass retail).",5 USD/mois.,compte courant + carte Visa Classic contractless.,,"Illicocash, Rawbank Online.",,,"accès basique, structure packagée claire.","•  Cible : particuliers (entrée de gamme, mass retail).
+•  Coût : 5 USD/mois.
+•  Produits : compte courant + carte Visa Classic contractless.
+•  Services associés : SMS Alert.
+•  Digital : Illicocash, Rawbank Online.
+•  Avantages : accès basique, structure packagée claire.",5.0,USD,PACKS
+Rawbank,Pack Premium,particuliers revenus intermédiaires,10 USD/mois,compte courant + épargne,Visa Gold Contactless,"Illicocash, Rawbank Online",Non indiqué,Non indiqué,,"•  Cible : particuliers revenus intermédiaires
+•  Coût : 10 USD/mois
+•  Produits : compte courant + épargne
+•  Cartes : Visa Gold Contactless
+•  Services associés : alertes SMS
+•  Digital : Illicocash, Rawbank Online
+•  Crédits : Non indiqué
+•  Assurances : Non indiqué",10.0,USD,PACKS
+Rawbank,Pack Prestige,clientèle haut revenu,25 USD/mois,compte courant + épargne,Visa Platinum contactless,"Illicocash, Rawbank Online",Non indiqué,Non indiqué,Non indiqué,"•  Cible : clientèle haut revenu
+•  Coût : 25 USD/mois
+•  Produits : compte courant + épargne
+•  Cartes : Visa Platinum contactless
+•  Services associés : alertes SMS/e-mail
+•  Digital : Illicocash, Rawbank Online
+•  Crédits : Non indiqué
+•  Assurances : Non indiqué
+•  Avantages : Non indiqué",25.0,USD,PACKS
+Rawbank,Pack Infinite,clientèle très haut revenu (VVIP),55 USD/mois,compte courant + épargne,Visa Infinite,"Illicocash, Rawbank Online",Non indiqué,Assurance vie,Non indiqué,"•  Cible : clientèle très haut revenu (VVIP)
+•  Coût : 55 USD/mois
+•  Produits : compte courant + épargne
+•  Cartes : Visa Infinite
+•  Services associés : alertes SMS/e-mail
+•  Digital : Illicocash, Rawbank Online
+•  Crédits : Non indiqué
+•  Assurances : Assurance vie
+•  Avantages : Non indiqué",55.0,USD,PACKS
+Ecobank,Packs Classic & Direct,"entrée de gamme, deux variantes : Classic (formel, salariés) et Direct (plus léger, probablement mass retail digital).",,,"Visa Classic, carte virtuelle.",Banque à distance / Ecobank Mobile,"équipements, auto, découvert.","carte, compte.",,"•  Cible : entrée de gamme, deux variantes : Classic (formel, salariés) et Direct (plus léger, probablement mass retail digital).
+•  Produits :
+•  Comptes multiples (salaire, épargne, Xpress, PEL).
+•  Placements (Épargne projet).
+•  Cartes : Visa Classic, carte virtuelle.
+•  Digital : Banque à distance / Ecobank Mobile
+•  Crédits : équipements, auto, découvert.
+•  Assurances : carte, compte.",,,PACKS
+Ecobank,Pack Advantage,milieu de gamme,Non indiqué,"comptes multiples (salaire, épargne, Xpress, PEL), dépôts à terme","Visa Gold, Visa Classic, carte virtuelle (selon pack)","banque à distance, appli mobile","crédit équipement, crédit auto, découvert, immobilier","Etudes, auto, voyages","accès à dépôts à terme, assurances incluses","•  Cible : milieu de gamme
+•  Coût : Non indiqué
+•  Produits : comptes multiples (salaire, épargne, Xpress, PEL), dépôts à terme
+•  Cartes : Visa Gold, Visa Classic, carte virtuelle (selon pack)
+•  Services associés : banque à distance
+•  Crédits : crédit équipement, crédit auto, découvert, immobilier
+•  Assurances : Etudes, auto, voyages
+•  Digital : banque à distance, appli mobile
+•  Avantages : accès à dépôts à terme, assurances incluses",,,PACKS
+Ecobank,Pack Advantage Plus,VIP,Non indiqué,"comptes multiples, placements (PEL, dépôts à terme)",Visa Gold,appli mobile + banque à distance,"équipement, auto, découvert","compte, carte, voyage",accès à produits de placement et assurance intégrée + gestionnaire de compte dédié.,"•  Cible : VIP
+•  Coût : Non indiqué
+•  Produits : comptes multiples, placements (PEL, dépôts à terme)
+•  Cartes : Visa Gold
+•  Services associés : banque à distance
+•  Crédits : équipement, auto, découvert
+•  Assurances : compte, carte, voyage
+•  Digital : appli mobile + banque à distance
+•  Avantages : accès à produits de placement et assurance intégrée + gestionnaire de compte dédié.",,,PACKS
+Ecobank,Pack Premier,clientèle VVIP,Non indiqué,"comptes multiples, placements (PEL, dépôts à terme)","Visa Platinum, possibilité de carte Infinite selon déclinaison locale",appli mobile + banque à distance,"équipement, auto, découvert","compte, carte, voyage","Accès VIP en agence, assurance vie","•  Cible : clientèle VVIP
+•  Coût : Non indiqué
+•  Produits : comptes multiples, placements (PEL, dépôts à terme)
+•  Cartes : Visa Platinum, possibilité de carte Infinite selon déclinaison locale
+•  Services associés : banque à distance, gestion personnalisée
+•  Crédits : équipement, auto, découvert
+•  Assurances : compte, carte, voyage
+•  Digital : appli mobile + banque à distance
+•  Avantages : Accès VIP en agence, assurance vie",,,PACKS
+BGFI Bank,Pack Cuivre,particuliers à revenu modeste.,7 USD/mois HTVA.,"compte courant, carte Visa Classique.",,"BGFI Mobile, BGFI Online (virements locaux).",découvert automatique (25% du salaire).,,retraits gratuits sur GAB BGFI.,"•  Cible : particuliers à revenu modeste.
+•  Coût : 7 USD/mois HTVA.
+•  Produits : compte courant, carte Visa Classique.
+•  Services associés : BGFI Alerte (notifications).
+•  Digital : BGFI Mobile, BGFI Online (virements locaux).
+•  Crédits : découvert automatique (25% du salaire).
+•  Avantages : retraits gratuits sur GAB BGFI.",7.0,USD,PACKS
+BGFI Bank,Pack Cobalt,particuliers à revenu intermédiaire,12 USD/mois HTVA,compte courant,Visa Gold,"BGFI Mobile, BGFI Online",découvert automatique (30% du salaire),Non indiqué,retraits gratuits sur GAB BGFI,"•  Cible : particuliers à revenu intermédiaire
+•  Coût : 12 USD/mois HTVA
+•  Produits : compte courant
+•  Cartes : Visa Gold
+•  Services associés : BGFI Alerte
+•  Digital : BGFI Mobile, BGFI Online
+•  Crédits : découvert automatique (30% du salaire)
+•  Assurances : Non indiqué
+•  Avantages : retraits gratuits sur GAB BGFI",12.0,USD,PACKS
+BGFI Bank,Pack Diamant,clientèle VIP,18 USD/mois HTVA (selon palier),compte courant,Visa Platinum,"BGFI Mobile, BGFI Online",découvert automatique (35% du salaire),Non indiqué,"conciergerie, retraits GAB BGFI gratuits","•  Cible : clientèle VIP
+•  Coût : 18 USD/mois HTVA (selon palier)
+•  Produits : compte courant
+•  Cartes : Visa Platinum
+•  Services associés : BGFI Alerte
+•  Digital : BGFI Mobile, BGFI Online
+•  Crédits : découvert automatique (35% du salaire)
+•  Assurances : Non indiqué
+•  Avantages : conciergerie, retraits GAB BGFI gratuits",18.0,USD,PACKS
+BOA,Packs Viva & Salaria,particuliers / salariés (paliers de revenus).,"2,5 USD pack viva et 12 USD pack salaria.","compte courant + épargne, carte Sésame turquoise et carte Visa Bleu.",,appli MyBOA.,découvert automatique (20% pack Viva et 50% pack salaria),,2ème carte à 50% des frais de souscription pour le pack salaria,"•  Cible : particuliers / salariés (paliers de revenus).
+•  Coût : 2,5 USD pack viva et 12 USD pack salaria.
+•  Produits : compte courant + épargne, carte Sésame turquoise et carte Visa Bleu.
+•  Digital : appli MyBOA.
+•  Crédits: découvert automatique (20% pack Viva et 50% pack salaria)
+•  Avantages : 2ème carte à 50% des frais de souscription pour le pack salaria",2.5,USD,PACKS
+BOA,Pack Salaria Prima,salariés revenus intermédiaires (500-1 000 USD/mois),15 USD/mois,compte courant + épargne,Visa Gold,,découvert automatique (50% du salaire),Non indiqué,deuxième carte à -50%,"•  Cible : salariés revenus intermédiaires (500–1 000 USD/mois)
+•  Coût : 15 USD/mois
+•  Produits : compte courant + épargne
+•  Cartes : Visa Gold
+•  Services associés : appli MBOA, virement permanent
+•  Crédits : découvert automatique (50% du salaire)
+•  Assurances : Non indiqué
+•  Avantages : deuxième carte à -50%",15.0,USD,PACKS
+BOA,Pack Elite,VIP (hauts revenus),30 USD/mois,compte courant + épargne,Visa Platinum,,"Découvert automatique (60% ), crédit équivalent à un mois de salaire sur 10 mois, taux préféreniel pour crédits de consommation lors des campagnes commerciales",Non indiqué,"2e carte à -50%, etui carte personnalisé, badge VIP, porte-chéquier personnalisé","•  Cible : VIP (hauts revenus)
+•  Coût : 30 USD/mois
+•  Produits : compte courant + épargne
+•  Cartes : Visa Platinum
+•  Services associés : appli MBOA, virement permanent
+•  Crédits : Découvert automatique (60% ), crédit équivalent à un mois de salaire sur 10 mois, taux préféreniel pour crédits de consommation lors des campagnes commerciales
+•  Assurances : Non indiqué
+•  Avantages : 2e carte à -50%, etui carte personnalisé, badge VIP, porte-chéquier personnalisé",30.0,USD,PACKS

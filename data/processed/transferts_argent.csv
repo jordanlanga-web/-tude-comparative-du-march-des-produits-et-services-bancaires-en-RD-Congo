@@ -1,0 +1,26 @@
+﻿source_feuille,source_ligne,banque,banque_brut,banque_alias_reconnu,service
+SERVICES TRANSFERTS D'ARGENT,4,Rawbank,Rawbank,True,Moneygram
+SERVICES TRANSFERTS D'ARGENT,5,Rawbank,Rawbank,True,China Express
+SERVICES TRANSFERTS D'ARGENT,6,Equity BCDC,EquityBCDC,True,Moneygram
+SERVICES TRANSFERTS D'ARGENT,7,Equity BCDC,EquityBCDC,True,WesternUnion
+SERVICES TRANSFERTS D'ARGENT,8,First Bank DRC,FirstBank,True,WesternUnion
+SERVICES TRANSFERTS D'ARGENT,9,First Bank DRC,FirstBank,True,Rapidcash
+SERVICES TRANSFERTS D'ARGENT,10,Ecobank,Ecobank,True,Moneygram
+SERVICES TRANSFERTS D'ARGENT,11,Ecobank,Ecobank,True,RIA
+SERVICES TRANSFERTS D'ARGENT,12,Ecobank,Ecobank,True,WesternUnion
+SERVICES TRANSFERTS D'ARGENT,13,Access Bank,Access Bank,True,Moneygram
+SERVICES TRANSFERTS D'ARGENT,14,Access Bank,Access Bank,True,Access Africa
+SERVICES TRANSFERTS D'ARGENT,15,Access Bank,Access Bank,True,WesternUnion
+SERVICES TRANSFERTS D'ARGENT,16,BOA,Bank of Africa (BOA),True,BOA Express
+SERVICES TRANSFERTS D'ARGENT,17,BOA,Bank of Africa (BOA),True,WesternUnion
+SERVICES TRANSFERTS D'ARGENT,18,Sofibanque,Sofibanque,True,WesternUnion
+SERVICES TRANSFERTS D'ARGENT,19,Sofibanque,Sofibanque,True,RIA
+SERVICES TRANSFERTS D'ARGENT,20,BGFI Bank,BGFI Bank,True,Moneygram
+SERVICES TRANSFERTS D'ARGENT,21,BGFI Bank,BGFI Bank,True,RIA
+SERVICES TRANSFERTS D'ARGENT,22,BGFI Bank,BGFI Bank,True,WesternUnion
+SERVICES TRANSFERTS D'ARGENT,23,UBA,United Bank of Africa (UBA),True,Moneygram
+SERVICES TRANSFERTS D'ARGENT,24,UBA,United Bank of Africa (UBA),True,Africash
+SERVICES TRANSFERTS D'ARGENT,25,CRDB Bank,CRDB Bank ,True,
+SERVICES TRANSFERTS D'ARGENT,26,TMB,TMB,True,
+SERVICES TRANSFERTS D'ARGENT,27,Solidaire Banque,Solidaire banque ,True,
+SERVICES TRANSFERTS D'ARGENT,28,Afriland First Bank,Afriland,True,

@@ -1,0 +1,758 @@
+﻿source_feuille,source_ligne,banque,banque_brut,banque_alias_reconnu,ville,province,reference,devise_disponible,nb_moniteurs,nb_moniteurs_usd,nb_moniteurs_cdf
+ATMs,2,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,Park hotel lubumbashi,USD,1,1.0,
+ATMs,3,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Huilerie/ 30 Juin,USD CDF,2,1.0,1.0
+ATMs,4,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Gare centrale,USD,1,1.0,
+ATMs,5,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,LC WAIKIKI Cimetière Gombe,USD,1,1.0,
+ATMs,6,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Kintambo Magasin/ Réf. Hôpital,USD CDF,4,2.0,2.0
+ATMs,7,Equity BCDC,EQUITY BCDC,True,Isiro,Haut-Uélé,"14i, avenue Consolata, Quartier MAMBAYA EquityBCDC - ISIRO",USD CDF,2,1.0,1.0
+ATMs,8,Equity BCDC,EQUITY BCDC,True,Durba,Haut-Uélé,Quartier Toyota EquityBCDC - DURBA,USD CDF,2,1.0,1.0
+ATMs,9,Equity BCDC,EQUITY BCDC,True,Kibali,Haut-Uélé,"Avenue Kibali, Quartier Toyota EquityBCDC - KIBALI",USD CDF,2,1.0,1.0
+ATMs,10,Equity BCDC,EQUITY BCDC,True,Butembo,Nord-Kivu,N0 29 Rue présientielle,USD CDF,2,1.0,1.0
+ATMs,11,Equity BCDC,EQUITY BCDC,True,Lufu,Kongo Central,Immeuble DGDA Port,USD,1,1.0,
+ATMs,12,Equity BCDC,EQUITY BCDC,True,Inga,Kongo Central,"Camp Shongo site Inga, E37",USD CDF,2,1.0,1.0
+ATMs,13,Equity BCDC,EQUITY BCDC,True,Lukala,Kongo Central,Route Kinshasa Matadi 151,USD CDF,2,1.0,1.0
+ATMs,14,Equity BCDC,EQUITY BCDC,True,Mbanza-Ngungu,Kongo Central,"AV. Mobutu, N°1 bis",USD CDF,2,1.0,1.0
+ATMs,15,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Huilerie/ Rpt,USD,1,1.0,
+ATMs,16,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,"14ÈME RUE LIMETE INDUSTRIELLE non loin de l'avenue de l’amitié Congo-Japon (ex. Poids Lourds), C/LIMETE Station Log",USD,1,1.0,
+ATMs,17,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Rond Point victoire,USD CDF,4,4.0,4.0
+ATMs,18,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Limete 7e rue place commercial,USD CDF,3,1.0,2.0
+ATMs,19,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,GG Mart Hasson,USD,1,1.0,
+ATMs,20,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,"Située sur l'avenue des Université, Réf. ROND POINT BONGOLO, Q/ YOLO-NORD, C/ KALAMU",USD,1,1.0,
+ATMs,21,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,7e rue place commercial,USD CDF,4,2.0,2.0
+ATMs,22,First Bank DRC,First Bank,True,Kananga,Kasaï Central,"Commune de Kananga, boulevard Lumumba en diagonale du grand hôtel de Kananga",USD CDF,4,2.0,2.0
+ATMs,23,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard / Gombe (Siège),USD CDF,10,5.0,5.0
+ATMs,24,Equity BCDC,EQUITY BCDC,True,Kasumbalesa,Haut-Katanga,"11070, Route Lubumbashi",USD CDF,2,1.0,1.0
+ATMs,25,Equity BCDC,EQUITY BCDC,True,Kambove,Haut-Katanga,"123, Avenue Okito Quariter Makomeno",USD CDF,2,1.0,1.0
+ATMs,26,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Rond Point victoire derrière la station total,USD CDF,2,1.0,1.0
+ATMs,27,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Mall/ gombe,USD,1,1.0,
+ATMs,28,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Limete 7e rue,USD CDF,2,1.0,1.0
+ATMs,29,Equity BCDC,EQUITY BCDC,True,Kananga,Kasaï Central,La mairie de Kananga,USD,1,1.0,
+ATMs,30,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Rond Point gambela,USD CDF,2,1.0,1.0
+ATMs,31,Equity BCDC,EQUITY BCDC,True,Mbuji Mayi,Kasaï Oriental,"Station de service kcc, Bakwadianga",USD,1,1.0,
+ATMs,32,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,Rond Point kimwenza,USD ,1,1.0,
+ATMs,33,Access Bank,Access Bank,True,Kinshasa,Kinshasa,Limete 7e rue,USD CDF,3,1.0,2.0
+ATMs,34,TMB,TMB,True,Kananga,Kasaï Central,,USD CDF,2,1.0,1.0
+ATMs,35,Rawbank,Rawbank,True,Kananga,Kasaï Central,Boulevard Lumumba en diagonale de la résidence du Gouverneur.,USD CDF,3,1.0,2.0
+ATMs,36,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Rond-point forest com,USD CDF,2,1.0,1.0
+ATMs,37,Equity BCDC,EQUITY BCDC,True,Kananga,Kasaï Central,"Av. Du commerce, la nationale n°1/en face de l'Eglise CEC kga2",USD CDF,2,1.0,1.0
+ATMs,38,Equity BCDC,EQUITY BCDC,True,Kananga,Kasaï Central,Boulevard Lumumba à côté du bureau de la CADECO,USD CDF,6,1.0,5.0
+ATMs,39,UBA,UBA,True,Kinshasa,Kinshasa,Rond Point kimpwanza,USD CDF,2,1.0,1.0
+ATMs,40,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Rond Point kimpwanza kasa-vubu,USD,1,1.0,
+ATMs,41,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Limete 18e rue,USD,1,1.0,
+ATMs,42,Access Bank,Access Bank,True,Kinshasa,Kinshasa,Rond Point kimpwanza,USD CDF,3,1.0,2.0
+ATMs,43,Equity BCDC,EQUITY BCDC,True,Kisangani,Tshopo,Rond-point IBTP,USD,1,1.0,
+ATMs,44,TMB,TMB,True,Mbandaka,Équateur,En face de solidaire,USD CDF,1,1.0,
+ATMs,45,TMB,TMB,True,Bunia,Ituri,Agence TMB BUNIA,USD CDF,1,1.0,1.0
+ATMs,46,Access Bank,Access Bank,True,Lubumbashi,Haut-Katanga,Access,USD CDF,2,1.0,1.0
+ATMs,47,Equity BCDC,EQUITY BCDC,True,Mbuji Mayi,Kasaï Oriental,Hôtel Gloria,USD,1,1.0,
+ATMs,48,Rawbank,Rawbank,True,Kisangani,Tshopo,Rond-point BATAM/UNIKIS,USD CDF,2,1.0,1.0
+ATMs,49,Equity BCDC,EQUITY BCDC,True,Kananga,Kasaï Central,Université pédagogique de Kananga,CDF,1,,1.0
+ATMs,50,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Debonome,USD CDF,4,2.0,2.0
+ATMs,51,BOA,Bank of africa( BOA),True,Kisangani,Tshopo,Marcher central,USD CDF,2,1.0,1.0
+ATMs,52,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Boulevard lumumba debonome,USD,1,1.0,
+ATMs,53,Equity BCDC,EQUITY BCDC,True,Kisangani,Tshopo,Equity-BCDC derrière la BCC,USD CDF,2,1.0,1.0
+ATMs,54,Equity BCDC,EQUITY BCDC,True,Bunia,Ituri,EQUITY BCDC AGENCE DE BUNIA,USD CDF,2,1.0,1.0
+ATMs,55,First Bank DRC,First Bank,True,Bunia,Ituri,Agence FIRST BANK BUNIA,USD CDF,2,1.0,1.0
+ATMs,56,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,Ecobank,CDF,1,,1.0
+ATMs,57,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Arrêt Cartoum,USD CDF,2,1.0,1.0
+ATMs,58,Equity BCDC,EQUITY BCDC,True,Mbuji Mayi,Kasaï Oriental,Hôtel Métropole,USD,1,1.0,
+ATMs,59,First Bank DRC,First Bank,True,Kisangani,Tshopo,First Bank AMICONGO,USD,4,2.0,
+ATMs,60,Rawbank,Rawbank,True,Kisangani,Tshopo,En face de BELTEXCO,USD CDF,4,2.0,2.0
+ATMs,61,First Bank DRC,First Bank,True,Mbandaka,Équateur,Entre Ministère de la justice et de la Santé/Équateur,USD CDF,3,1.0,2.0
+ATMs,62,First Bank DRC,First Bank,True,Mbuji Mayi,Kasaï Oriental,Inga/ Orange,USD CDF,2,1.0,1.0
+ATMs,63,TMB,TMB,True,Lubumbashi,Haut-Katanga,TMB,USD CDF,2,1.0,1.0
+ATMs,64,BGFI Bank,Bgfi Bank,True,Bunia,Ituri,AGENCE BGFI BANK BUNIA,USD,1,1.0,
+ATMs,65,Equity BCDC,EQUITY BCDC,True,Kisangani,Tshopo,À côté de station 10 TEN GASSOIL,USD,1,1.0,
+ATMs,66,TMB,TMB,True,Kisangani,Tshopo,ATM TMB,USD CDF,2,1.0,1.0
+ATMs,67,BGFI Bank,Bgfi Bank,True,Mbuji Mayi,Kasaï Oriental,ATM bgfi à côté de la prison centrale,USD,1,1.0,
+ATMs,68,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Météo,USD,1,1.0,
+ATMs,69,Rawbank,Rawbank,True,Kisangani,Tshopo,"Rond-point du Canon, station SONAHYDRO",USD,1,1.0,
+ATMs,70,TMB,TMB,True,Lubumbashi,Haut-Katanga,TMB/Parquet 2,USD CDF,1,1.0,1.0
+ATMs,71,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Kasa-vubu en face de l'usine upak,USD CDF,2,1.0,1.0
+ATMs,72,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,"Kinkanda, Kin Marché",USD,1,1.0,
+ATMs,73,Equity BCDC,EQUITY BCDC,True,Kisangani,Tshopo,"Rond-point du Canon, station ENGEN",USD CDF,2,1.0,1.0
+ATMs,74,Equity BCDC,EQUITY BCDC,True,Kisangani,Tshopo,Rond-point espace 3000,USD CDF,2,1.0,1.0
+ATMs,75,TMB,TMB,True,Kalemie,Tanganyika,"Centre ville , avenue Lumumba, commune de kalemie",USD,1,1.0,
+ATMs,76,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Météo bahumbu,USD CDF,2,1.0,1.0
+ATMs,77,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Bibwa,USD CDF,2,1.0,1.0
+ATMs,78,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Rond poind ngaba,USD CDF,3,2.0,1.0
+ATMs,79,Ecobank,Ecobank,True,Matadi,Kongo Central,"Rond Point couvant, juste en face de l'entrée la paillote",USD CDF,2,1.0,1.0
+ATMs,80,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Galerie en face de Memling,USD CDF,2,1.0,1.0
+ATMs,81,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Hôtel Memling,USD CDF,2,1.0,1.0
+ATMs,82,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Station moleart bandal,USD CDF,2,1.0,1.0
+ATMs,83,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Rond poind ngaba,USD CDF,2,1.0,1.0
+ATMs,84,TMB,TMB,True,Mbuji Mayi,Kasaï Oriental,"En face de la mairie de Mbujimayi, juste à côté de la finca",USD CDF,2,1.0,1.0
+ATMs,85,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,Hôtel Vivi Palace,USD,1,1.0,
+ATMs,86,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Kin marché Righini,USD CDF,2,1.0,1.0
+ATMs,87,Equity BCDC,EQUITY BCDC,True,Mbuji Mayi,Kasaï Oriental,"Direction provincial equity, près de la poste, en diagonale de l'ancien gouvernorat de province",USD,2,1.0,
+ATMs,88,Sofibanque,Sofibanque,True,Matadi,Kongo Central,"Hôpital Bondeko, en face de la sous traitance Kewipa",USD,1,1.0,
+ATMs,89,BOA,Bank of africa( BOA),True,Matadi,Kongo Central,Ville/Amis Congo,USD CDF,2,1.0,1.0
+ATMs,90,First Bank DRC,First Bank,True,Kalemie,Tanganyika,"Place Maendeleo. A côté du bureau vodacom. Avenue Lumumba, Commun du Lac",CDF,2,1.0,1.0
+ATMs,91,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,"Ville Basse, Ami Congo.",USD,1,1.0,
+ATMs,92,Access Bank,Access Bank,True,Kinshasa,Kinshasa,Bandal oasis,USD CDF,2,1.0,
+ATMs,93,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Bandal oasis,USD,1,1.0,
+ATMs,94,TMB,TMB,True,Kinshasa,Kinshasa,Bandal oasis,USD CDF,1,1.0,
+ATMs,95,First Bank DRC,First Bank,True,Matadi,Kongo Central,Ville Basse,USD CDF,2,1.0,1.0
+ATMs,96,Ecobank,Ecobank,True,Matadi,Kongo Central,"Éco Bank, Ville Basse. A côté de la SNEL",USD,1,1.0,
+ATMs,97,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Kin marché 20 Mai ,USD CDF,4,2.0,2.0
+ATMs,98,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station Total Moalart,USD CDF,2,1.0,1.0
+ATMs,99,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Kin marché bandal tshibangu,USD,1,1.0,
+ATMs,100,Access Bank,Access Bank,True,Kinshasa,Kinshasa,Siège,USD CDF,3,2.0,1.0
+ATMs,101,Access Bank,Access Bank,True,Kinshasa,Kinshasa,Unikin,USD CDF,2,1.0,1.0
+ATMs,102,Access Bank,Access Bank,True,Kinshasa,Kinshasa,HEC Kin,USD CDF,2,1.0,1.0
+ATMs,103,Access Bank,Access Bank,True,Kinshasa,Kinshasa,GB,USD CDF,2,1.0,1.0
+ATMs,104,Access Bank,Access Bank,True,Kinshasa,Kinshasa,UPN,USD CDF,2,1.0,1.0
+ATMs,105,Access Bank,Access Bank,True,Kinshasa,Kinshasa,Pull man,USD CDF,2,1.0,1.0
+ATMs,106,Access Bank,Access Bank,True,Matadi,Kongo Central,Avenue Major Vangu,USD CDF,2,1.0,1.0
+ATMs,107,Access Bank,Access Bank,True,Ibanda,Sud-Kivu,En face de la mairie Bukavu ,USD,1,1.0,
+ATMs,108,Access Bank,Access Bank,True,Goma,Nord-Kivu,En face de chamoki,USD CDF,2,1.0,1.0
+ATMs,109,Access Bank,Access Bank,True,Matadi,Kongo Central,"Ville Basse, a côté de la First Bank.",USD CDF,3,2.0,1.0
+ATMs,110,TMB,TMB,True,Kinshasa,Kinshasa,Monishop,USD CDF,2,1.0,1.0
+ATMs,111,BOA,Bank of africa( BOA),True,Matadi,Kongo Central,Avenue Milher Lutelho voir bâtiment Sokin ville basse. Q. Ville basse,USD CDF,2,1.0,1.0
+ATMs,112,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Monishop,USD CDF,2,1.0,1.0
+ATMs,113,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,Monishop,USD CDF,2,1.0,1.0
+ATMs,114,UBA,UBA,True,Matadi,Kongo Central,"Ville Basse, en face de Airtel.",USD CDF,2,1.0,1.0
+ATMs,115,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Monishop,USD CDF,2,1.0,1.0
+ATMs,116,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,Gouvernorat MATADI,USD CDF,2,1.0,1.0
+ATMs,117,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,Entrée Damar / Ville,USD CDF,2,1.0,1.0
+ATMs,118,TMB,TMB,True,Matadi,Kongo Central,"Ville Basse, Ogefrem",USD CDF,2,1.0,1.0
+ATMs,119,BGFI Bank,Bgfi Bank,True,Matadi,Kongo Central,"Ville Basse, Ogefrem Matadi.",USD,2,1.0,
+ATMs,120,UBA,UBA,True,Kinshasa,Kinshasa,Marché Bitabe,USD CDF,2,1.0,1.0
+ATMs,121,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Masina pascal,USD CDF,2,1.0,1.0
+ATMs,122,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Bibwa,USD CDF,2,1.0,1.0
+ATMs,123,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Kimbuta,USD CDF,2,1.0,1.0
+ATMs,124,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station Total Boulevard Kimbuta,USD CDF,2,1.0,1.0
+ATMs,125,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Food market,USD CDF,2,1.0,1.0
+ATMs,126,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Agence Kin marché Kalamu,USD CDF,2,1.0,1.0
+ATMs,127,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Food market,USD CDF,2,1.0,1.0
+ATMs,128,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Méga mart  sans fil,USD CDF,2,1.0,1.0
+ATMs,129,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Quartier 1,USD CDF,2,1.0,1.0
+ATMs,130,TMB,TMB,True,Kinshasa,Kinshasa,Quartier 1,USD CDF,2,1.0,1.0
+ATMs,131,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Station engen,USD CDF,2,1.0,1.0
+ATMs,132,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station engen,USD CDF,2,1.0,1.0
+ATMs,133,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station engen Sainte Thérèse,USD CDF,2,1.0,1.0
+ATMs,134,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,14eme rue ver la route qui mène poids lourd,USD,1,1.0,
+ATMs,135,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,14eme rue,USD,1,1.0,
+ATMs,136,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Station total route poids lourd isam,CDF,2,,2.0
+ATMs,137,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station total route poinds lourd isam,USD,1,1.0,
+ATMs,138,Rawbank,Rawbank,True,Kinshasa,Kinshasa,Kinmarché  20 Mai ,USD,1,1.0,
+ATMs,139,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Kinshasa,USD,1,1.0,
+ATMs,140,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Commerce,USD CDF,2,1.0,1.0
+ATMs,141,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Aviateurs,USD CDF,2,1.0,1.0
+ATMs,142,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,BLVD du 30 juin ex. Rawbank,USD CDF,2,1.0,1.0
+ATMs,143,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Rotana,USD CDF,2,1.0,1.0
+ATMs,144,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,BLVD du 30 juin,USD CDF,2,1.0,1.0
+ATMs,145,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Mont-Ngafula,USD CDF,2,1.0,1.0
+ATMs,146,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Masina pascal,USD CDF,2,1.0,1.0
+ATMs,147,BOA,Bank of africa( BOA),True,Goma,Nord-Kivu,Q. Murara,USD CDF,2,1.0,1.0
+ATMs,148,BOA,Bank of africa( BOA),True,Goma,Nord-Kivu,Bdgl,USD CDF,2,1.0,1.0
+ATMs,149,BOA,Bank of africa( BOA),True,Kinshasa,Kinshasa,Baramoto,USD CDF,2,1.0,1.0
+ATMs,150,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Station total référence baramoto,CDF,3,,3.0
+ATMs,151,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station total Lemba échangeur,USD,1,1.0,
+ATMs,152,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,GG mart Sous région Lemba,USD CDF,2,1.0,1.0
+ATMs,153,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Kin marché matete,USD,1,1.0,
+ATMs,154,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Triangle campus,USD,1,1.0,
+ATMs,155,Access Bank,Access Bank,True,Lubumbashi,Haut-Katanga,Hotel Upemba,USD,1,1.0,
+ATMs,156,BOA,Bank of africa( BOA),True,Lubumbashi,Haut-Katanga,Bâtiment defacto,USD CDF,2,1.0,1.0
+ATMs,157,TMB,TMB,True,Lubumbashi,Haut-Katanga,La plage,USD CDF,1,1.0,1.0
+ATMs,158,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,Station engen,USD CDF,2,1.0,1.0
+ATMs,159,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Upn,USD,1,1.0,
+ATMs,160,Ecobank,Ecobank,True,Kinshasa,Kinshasa,UPN,USD,2,1.0,
+ATMs,161,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Matadi kibala,USD CDF,2,1.0,1.0
+ATMs,162,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Campus Unikin,USD CDF,2,1.0,1.0
+ATMs,163,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Kabambare,USD CDF,2,1.0,1.0
+ATMs,164,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,H22,USD,2,1.0,
+ATMs,165,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Non loin de la station h22,USD CDF,2,1.0,1.0
+ATMs,166,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Delvaux route Matadi ,USD,1,1.0,
+ATMs,167,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Station engen 20 mai ,USD,1,1.0,
+ATMs,168,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Siège,USD CDF,2,1.0,1.0
+ATMs,169,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Agence Victoire,USD CDF,2,1.0,1.0
+ATMs,170,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Joli Parc ,USD,1,1.0,
+ATMs,171,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Engen Socimat,USD,1,1.0,
+ATMs,172,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Hypermarché GG mart,USD,1,1.0,
+ATMs,173,Ecobank,Ecobank,True,Kinshasa,Kinshasa,Station cobil kitambo,USD,1,1.0,
+ATMs,174,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,Station cobil kitambo magasin,USD,1,1.0,
+ATMs,175,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station Egen,USD,1,1.0,
+ATMs,176,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,Station service petrosil,USD CDF,2,1.0,1.0
+ATMs,177,TMB,TMB,True,Lubumbashi,Haut-Katanga,Shoprite,USD CDF,1,1.0,1.0
+ATMs,178,BGFI Bank,Bgfi Bank,True,Lubumbashi,Haut-Katanga,En face du Pullman karavia,USD CDF,2,1.0,1.0
+ATMs,179,CRDB Bank,CRDB,True,Lubumbashi,Haut-Katanga,Allilac center,USD CDF,2,1.0,1.0
+ATMs,180,BGFI Bank,Bgfi Bank,True,Lubumbashi,Haut-Katanga,Paroisse Saint elisabeth,USD CDF,2,1.0,1.0
+ATMs,181,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Clinique Ngaliema,USD CDF,2,1.0,1.0
+ATMs,182,Equity BCDC,EQUITY BCDC,True,Tshikapa,Kasaï,Rond point ndjendje en diagonale de la regideso ,USD CDF,2,2.0,
+ATMs,183,Equity BCDC,EQUITY BCDC,True,Tshikapa,Kasaï,Station Engen Kasaï,USD,1,1.0,
+ATMs,184,Equity BCDC,EQUITY BCDC,True,Tshikapa,Kasaï,"Route kinshasa, Dibumba 1",CDF,1,1.0,
+ATMs,185,TMB,TMB,True,Tshikapa,Kasaï,"42, boulevard Lumumba - Kanzala 083 054 1974 ATM",USD CDF,2,1.0,1.0
+ATMs,186,TMB,TMB,True,Kabinda,Lomami,"Kabinda-39, route nationale n°2 - Congo (ATM)",USD CDF,2,1.0,1.0
+ATMs,187,Rawbank,Rawbank,True,Kindu,Maniema,"102, Avenue du 4 Janvier Commune de KASUKU Ville de KINDU",USD CDF,3,2.0,1.0
+ATMs,188,TMB,TMB,True,Kindu,Maniema,"105, boulevard du 4 janvier - Kasuku",USD CDF,2,1.0,1.0
+ATMs,189,Rawbank,Rawbank,True,Kindu,Maniema,Avenue POTOPOTO,USD,1,1.0,
+ATMs,190,TMB,TMB,True,Kenge,Kwango,Kenge- Boulevard Lumumba - Masikita  (ATM),USD CDF,2,1.0,1.0
+ATMs,191,TMB,TMB,True,Kamina,Haut-Lomami,"25, avenue Lumumba - Centre Urbain 081 710 1884",USD CDF,2,1.0,1.0
+ATMs,192,Rawbank,Rawbank,True,Buta,Bas-Uele,Avenue Lumumba N°13,USD CDF,2,1.0,1.0
+ATMs,193,TMB,TMB,True,Gbadolite,Nord-Ubangi,"25, boulevard Mobutu (Bâtiment BCC - 2ème étage) - Lite 082 977 9191 ATM",USD CDF,1,1.0,
+ATMs,194,CRDB Bank,CRDB,True,Lubumbashi,Haut-Katanga,Aéoroport Luano,USD CDF,1,1.0,
+ATMs,195,CRDB Bank,CRDB,True,Lubumbashi,Haut-Katanga,Boulevard Mobutu Quartier industriel arrêt carrefour ,USD CDF,2,1.0,1.0
+ATMs,196,CRDB Bank,CRDB,True,Lubumbashi,Haut-Katanga,Boulevard msiri quartier Texaco arrêt texco ,USD CDF,2,1.0,1.0
+ATMs,197,CRDB Bank,CRDB,True,Lubumbashi,Haut-Katanga,Hypnose,USD CDF,2,1.0,1.0
+ATMs,198,CRDB Bank,CRDB,True,Kinshasa,Kinshasa,Réf. Lukusa,USD CDF,2,1.0,1.0
+ATMs,199,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,Route de Matadi,USD,1,1.0,
+ATMs,200,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,"Av/uganda
+Réf hôpital ngaliema",USD,1,1.0,
+ATMs,201,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,30 juin Royal,USD CDF,2,1.0,1.0
+ATMs,202,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,Cité des anciens combattants ,USD CDF,2,1.0,1.0
+ATMs,203,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,Hyper marché GG mart en face ,USD ,1,1.0,
+ATMs,204,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,Palais de la justice,USD ,1,1.0,
+ATMs,205,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,Léon hotel,USD CDF,2,1.0,1.0
+ATMs,206,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,GAB Venus – Réf. Rond-Point FORESCOM,USD,1,1.0,
+ATMs,207,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,GAB Jupiter – Beach Ngobila,USD,2,1.0,
+ATMs,208,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,"GAB Zimbali – Zimbali Flowers, Av. Forces Armées",USD,1,1.0,
+ATMs,209,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,GAB Pullman – Pullman Grand Hôtel,USD,1,1.0,
+ATMs,210,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,GAB Memling – Gombe,USD,1,1.0,
+ATMs,211,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,GAB Debonhomme – Matete,USD,1,1.0,
+ATMs,212,BGFI Bank,Bgfi Bank,True,Kinshasa,Kinshasa,"GAB Orion – 7e rue, Place Commercial",USD CDF,2,1.0,1.0
+ATMs,213,BGFI Bank,Bgfi Bank,True,Lubumbashi,Haut-Katanga,GAB Petit Frigo – Croisement Av. Kamanyola et Révolution,USD,1,1.0,
+ATMs,214,BGFI Bank,Bgfi Bank,True,Kolwezi,Lualaba,"GAB Mercure – 60, Av. Kasa-Vubu, Q. Biashara, C. Dilala",USD CDF,2,1.0,1.0
+ATMs,215,BGFI Bank,Bgfi Bank,True,Kolwezi,Lualaba,"GAB La Joie – Mall La Joie, Rond-Point Mwangeji",USD,1,1.0,
+ATMs,216,BGFI Bank,Bgfi Bank,True,Mbuji Mayi,Kasaï Oriental,"GAB Sirius – 30, Blvd Laurent Désiré Kabila",USD CDF,2,1.0,1.0
+ATMs,217,BGFI Bank,Bgfi Bank,True,Kasumbalesa,Haut-Katanga,GAB Neptune – Concession DGDA,USD CDF,2,1.0,1.0
+ATMs,218,BGFI Bank,Bgfi Bank,True,Bunia,Ituri,"GAB Mars – 67, Av. de la Libération, Q. Lumumba",USD CDF,2,1.0,1.0
+ATMs,219,BGFI Bank,Bgfi Bank,True,Sakania,Haut-Katanga,"GAB Bellatrix – Bâtiment Commercial, Port Sec de Sakania",USD,1,1.0,
+ATMs,220,Solidaire Banque,Solidaire banque ,True,Kinshasa,Kinshasa,"Addresse: No. 04, Avenue du marché, ",USD CDF,2,1.0,1.0
+ATMs,221,UBA,UBA,True,Kinshasa,Kinshasa,"Tombalbaye: 318, Avenue Tombalbaye. Commune de Gombe",USD CDF,2,1.0,1.0
+ATMs,222,UBA,UBA,True,Kinshasa,Kinshasa,"Libération: 1853, Avenue Libération. Commune de Gombe",USD CDF,2,1.0,1.0
+ATMs,223,UBA,UBA,True,Kinshasa,Kinshasa,24 novembre et kasavubu,USD CDF,2,1.0,1.0
+ATMs,224,UBA,UBA,True,Kinshasa,Kinshasa,Boulevard lumuba /paroisse Sainte famille/N'djili,USD CDF,2,1.0,1.0
+ATMs,225,UBA,UBA,True,Lubumbashi,Haut-Katanga,Avenue sendwe après en face de la Rawbank direction générale ,USD,1,1.0,
+ATMs,226,UBA,UBA,True,Lubumbashi,Haut-Katanga,Avenue Laurent Désiré Kabila dans l'enceinte de chicken inn orange ,USD CDF,2,1.0,1.0
+ATMs,227,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,Av Djamena ,USD ,1,1.0,
+ATMs,228,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,Route Lumumba/carousel ,USD ,2,2.0,
+ATMs,229,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,En diagonale de mulykap Terminal ,USD ,2,2.0,
+ATMs,230,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,Boulevard Katuba ,USD ,2,2.0,
+ATMs,231,Ecobank,Ecobank,True,Lubumbashi,Haut-Katanga,En face de cercle hippique ,USD ,2,2.0,
+ATMs,232,Ecobank,Ecobank,True,Matadi,Kongo Central,"Av. MAJOR VANGU N°23, Q. Ville Basse voir Bâtiment boîte de Nuit Accord Aréna",USD,1,1.0,
+ATMs,233,Ecobank,Ecobank,True,Matadi,Kongo Central,"Route Nationale N°1, Q. Ville Haute voir Couvent Lycée Vuvu Kieto",USD,1,1.0,
+ATMs,234,Ecobank,Ecobank,True,Matadi,Kongo Central,Route Nationale N•1,USD,1,1.0,
+ATMs,235,Ecobank,Ecobank,True,Matadi,Kongo Central,Route Nationale N°1 voir Lycée Vuvu Kieto,USD,1,1.0,
+ATMs,236,Ecobank,Ecobank,True,Kolwezi,Lualaba,Av: des pins Q/ biashara Dilala,USD CDF,2,1.0,1.0
+ATMs,237,Ecobank,Ecobank,True,Goma,Nord-Kivu,Blvd sake,USD CDF,2,1.0,1.0
+ATMs,238,Ecobank,Ecobank,True,Goma,Nord-Kivu,Chukudu,USD CDF,2,1.0,1.0
+ATMs,239,Ecobank,Ecobank,True,Goma,Nord-Kivu,Chukudu ,USD CDF,2,1.0,1.0
+ATMs,240,Ecobank,Ecobank,True,Goma,Nord-Kivu,Saint Esprit ,USD CDF,2,1.0,1.0
+ATMs,241,Ecobank,Ecobank,True,Bukavu,Sud-Kivu,Nyawera,USD CDF,2,1.0,1.0
+ATMs,242,Ecobank,Ecobank,True,Bukavu,Sud-Kivu,Av Patrice Émeri Lumumba/en face de l'église néo apostolique,USD CDF,2,1.0,1.0
+ATMs,243,Ecobank,Ecobank,True,Bukavu,Sud-Kivu,Nyawera en face de MMULANGANE ,USD CDF,2,1.0,1.0
+ATMs,244,Ecobank,Ecobank,True,Kinshasa,Kinshasa,"Avenue Commercial quartier 7, Q/7",USD CDF,2,1.0,1.0
+ATMs,245,Ecobank,Ecobank,True,Kinshasa,Kinshasa,"Marché de matete, Réf. Station Total",USD CDF,2,1.0,1.0
+ATMs,246,Ecobank,Ecobank,True,Kinshasa,Kinshasa,ENGEN  Débonhomme,USD,1,1.0,
+ATMs,247,Ecobank,Ecobank,True,Kinshasa,Kinshasa,"Engen Gombe, 24 nov.",USD,1,1.0,
+ATMs,248,Ecobank,Ecobank,True,Kinshasa,Kinshasa,8em rue,USD CDF,2,1.0,1.0
+ATMs,249,Ecobank,Ecobank,True,Kinshasa,Kinshasa,"Triangle campus , Lemba",USD CDF,2,1.0,1.0
+ATMs,250,Ecobank,Ecobank,True,Kinshasa,Kinshasa,"Salongo , Lemba",USD CDF,2,1.0,1.0
+ATMs,251,Sofibanque,Sofibanque,True,Kasumbalesa,Haut-Katanga,Kasumbalesa,USD,1,1.0,
+ATMs,252,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Siège,USD CDF,2,1.0,1.0
+ATMs,253,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Limete,USD CDF,2,1.0,1.0
+ATMs,254,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Utex,USD,1,1.0,
+ATMs,255,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Minafet,USD,1,1.0,
+ATMs,256,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa, Gombe VIP,USD CDF,2,1.0,1.0
+ATMs,257,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa, Delvaux,USD CDF,2,1.0,1.0
+ATMs,258,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Total RTNC,USD,1,1.0,
+ATMs,259,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Total Boloré,USD,1,1.0,
+ATMs,260,Sofibanque,Sofibanque,True,Lubumbashi,Haut-Katanga,Lubumbashi,USD CDF,2,1.0,1.0
+ATMs,261,Sofibanque,Sofibanque,True,Sakania,Haut-Katanga,Sakania,USD,1,1.0,
+ATMs,262,Sofibanque,Sofibanque,True,Bukavu,Sud-Kivu,Bukavu ,USD CDF,2,1.0,1.0
+ATMs,263,Sofibanque,Sofibanque,True,Kolwezi,Lualaba,Doko,USD,1,1.0,
+ATMs,264,Sofibanque,Sofibanque,True,Goma,Nord-Kivu,Goma,USD CDF,2,1.0,1.0
+ATMs,265,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Kinkole,USD,1,1.0,
+ATMs,266,Sofibanque,Sofibanque,True,Kinshasa,Kinshasa,Forescom,USD,1,1.0,
+ATMs,267,Sofibanque,Sofibanque,True,Moanda,Kongo Central,Moanda ,USD,1,1.0,
+ATMs,268,Sofibanque,Sofibanque,True,Likasi,Haut-Katanga,Likasi,USD,1,1.0,
+ATMs,269,Sofibanque,Sofibanque,True,Kolwezi,Lualaba,Kolwezi,USD CDF,2,1.0,1.0
+ATMs,270,First Bank DRC,First Bank,True,Kolwezi,Lualaba,Av /Kasa vubu / Q biashara Dilala,USD CDF,2,1.0,1.0
+ATMs,271,First Bank DRC,First Bank,True,Matadi,Kongo Central,"Avenue Major Vangu, Q. Ville Basse, en parallèle avec Agence Pacifique Trading",USD CDF,2,1.0,1.0
+ATMs,272,First Bank DRC,First Bank,True,Ibanda,Sud-Kivu,"A côté de chez kishibisha ,av PELumumba",USD CDF,2,1.0,1.0
+ATMs,273,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Brikin ,USD CDF,2,1.0,1.0
+ATMs,274,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Hyper marché GG mart ,USD,1,1.0,
+ATMs,275,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Route Matadi pigeon ,USD,1,1.0,
+ATMs,276,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Bon marché ,USD CDF,2,1.0,1.0
+ATMs,277,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Siège,USD CDF,6,4.0,2.0
+ATMs,278,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,24 nov.,USD CDF,2,1.0,1.0
+ATMs,279,First Bank DRC,First Bank,True,Kinshasa,Kinshasa,Boulevard lumuba/ arrêt tribunal,USD CDF,2,1.0,1.0
+ATMs,280,First Bank DRC,First Bank,True,Likasi,Haut-Katanga,"5003, Av. Kamaniola, Commune de Likasi",USD CDF,2,1.0,1.0
+ATMs,281,First Bank DRC,First Bank,True,Pweto,Haut-Katanga,"03, Av. J.D. Kabila LUALABA",USD CDF,2,1.0,1.0
+ATMs,282,First Bank DRC,First Bank,True,Boma,Kongo Central,"2515, Quai du Commerce, Commune de Nzadi",USD CDF,1,1.0,
+ATMs,283,First Bank DRC,First Bank,True,Kimpese,Kongo Central,"Route de Matadi, Commune de Songolo",USD CDF,1,1.0,
+ATMs,284,First Bank DRC,First Bank,True,Kikwit,Kongo Central,"04, Av. Bobozo, Ville Basse",USD CDF,1,1.0,
+ATMs,285,First Bank DRC,First Bank,True,Gemena,Sud-Ubangi,"663, Av. Mobutu / Sud UBANGI",USD CDF,2,1.0,1.0
+ATMs,286,First Bank DRC,First Bank,True,Beni,Nord-Kivu,"36, Blvd Nyamwisi, Commune de Beu",USD CDF,2,1.0,1.0
+ATMs,287,First Bank DRC,First Bank,True,Goma,Nord-Kivu,"97/8, Av. Kanyamuhanga, Commune de Goma",USD CDF,2,1.0,1.0
+ATMs,288,First Bank DRC,First Bank,True,Bukavu,Sud-Kivu,"25, Av. Président Lumumba, Quartier de la Botte",USD CDF,2,1.0,1.0
+ATMs,289,First Bank DRC,First Bank,True,Mbanza-Ngungu,Kongo Central,"253, Av. de la Poste, Ville de Mbanza-Ngungu",USD CDF,2,1.0,1.0
+ATMs,290,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM HDV CDF1Rue du marché N°09/C, C/GOMBE",CDF,1,,1.0
+ATMs,291,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM HDV CDF 2Rue du marché N°09/C, C/GOMBE",CDF,1,,1.0
+ATMs,292,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM LA COURONNE CDF21, Av Bandundu C/Gombe",CDF,1,,1.0
+ATMs,293,Rawbank,Rawbank,True,Bunia,Ituri,ATM Agence BUNIA CDFBlvd Av ITURI N° 5 Ville de BUNIA C/BUNIA,CDF,1,,1.0
+ATMs,294,Rawbank,Rawbank,True,Beni,Nord-Kivu,"ATM Agence BENI CDF24, Av. Blvd Nyamwisi Q/ Résidentiel Commune de BUNGULU",CDF,1,,1.0
+ATMs,295,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM GG Mart Supermarché40693, av. COLONEL MONDJIBA, C/ NGALIEMA",USD,1,1.0,
+ATMs,296,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM LA COURONNE CDF221, Av Bandundu C/Gombe",CDF,1,,1.0
+ATMs,297,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM LA COURONNE CDF321, Av Bandundu C/Gombe",CDF,1,,1.0
+ATMs,298,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM LIMETE CDF27è rue Bld Lumumba C/Limete,CDF,1,,1.0
+ATMs,299,Rawbank,Rawbank,True,Kamoa,Lualaba,"ATM Mine KansokoSite de Kamoa, TERRITOIRE DE MUTSHAT SHA",USD,1,1.0,
+ATMs,300,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM GARE Centre ONATRA CDFav .des senegalaises blvd 30 juin ,concession gare Centree C/Gombe",CDF,1,,1.0
+ATMs,301,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Victoire CDF01, Croisement des Av. eyala&Kasavubu",CDF,1,,1.0
+ATMs,302,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM GG Mart Supermarché40693, av. COLONEL MONDJIBA, C/ NGALIEMA",CDF,1,,1.0
+ATMs,303,Rawbank,Rawbank,True,Bukavu,Sud-Kivu,ATM Agence Bukavu CDFAv Patrice-Emery LUMUMBA N°105 C/IBANDA BUKAVU-RDC,CDF,1,,1.0
+ATMs,304,Rawbank,Rawbank,True,Moanda,Kongo Central,"ATM Agence Moanda CDFAv, du 30 Juin N°4 Moanda/ville",CDF,1,,1.0
+ATMs,305,Rawbank,Rawbank,True,Matadi,Kongo Central,"ATM Matadi CDF13,Av Major Vangu C/Mtd",CDF,1,,1.0
+ATMs,306,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Regideso CDFav des huileries croisement boulevard 30 juin,siege social REGIDESO",CDF,1,,1.0
+ATMs,307,Rawbank,Rawbank,True,Sendwe,Haut-Katanga,"ATM Siege Lubumbashi CDF91, av. Sendwe, Q/Makutano, C/Lshi",CDF,1,,1.0
+ATMs,308,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM Belair CDF1669,chaussée de kasenga,c/kampemba LUBUMBASHI",CDF,1,,1.0
+ATMs,309,Rawbank,Rawbank,True,Boma,Kongo Central,ATM Boma CDFAv Mankunku N°34 C/NZADI,CDF,1,,1.0
+ATMs,310,Rawbank,Rawbank,True,Goma,Nord-Kivu,ATM Agence Goma CDFAv Blvd Kanyamuhanga N°29/09 C/GOMA RDC,CDF,1,,1.0
+ATMs,311,Rawbank,Rawbank,True,Kalemie,Tanganyika,ATM KALEMI CDFConcession DGDA KALEMIE,CDF,1,,1.0
+ATMs,312,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Kintambo CDF121, Av.Bolemba Q/ Babylone Kinshasa/RDC",CDF,1,,1.0
+ATMs,313,Rawbank,Rawbank,True,Butembo,Nord-Kivu,"ATM Agence Butembo CDF9472, Av. Président de la République, Q/ Kambali, C/ Vulumba",CDF,1,,1.0
+ATMs,314,Rawbank,Rawbank,True,Likasi,Haut-Katanga,"ATM Agence Likasi CDF32, Av MamaYemo/Likasi",CDF,1,,1.0
+ATMs,315,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Interfina CDF3487, Bld du 30 Juin C/Gombe",CDF,1,,1.0
+ATMs,316,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM Limete CDF7è rue Bld Lumumba C/Limete,CDF,1,,1.0
+ATMs,317,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM UPC CDFCroisement Libération et victoire,CDF,1,,1.0
+ATMs,318,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM NDJILI CDF28, Crois Blvd Lumumba&Av. mazi, Q. 12, C/Ndjili",CDF,1,,1.0
+ATMs,319,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM UPN CDFAvenue L-D KABILA UPN Commune NGALIEMA,CDF,1,,1.0
+ATMs,320,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM SNEL CDF2831,Avenue de la Justice, C/GOMBE",CDF,1,,1.0
+ATMs,321,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Food Market Q1 CDF13, boulevard LUMUMBA,C/MASINA",CDF,1,,1.0
+ATMs,322,Rawbank,Rawbank,True,Kimpese,Kongo Central,ATM Agence Kimpese CDF2 bis/Avenue songololoQ/ Masamuna C / kimpese,CDF,1,,1.0
+ATMs,323,Rawbank,Rawbank,True,Mbuji-Mayi,Kasaï Oriental,ATM Agence Mbuji-Mayi CDFBoulevard LDK  47  MBUJIMAYI / DIULU,CDF,1,,1.0
+ATMs,324,Rawbank,Rawbank,True,Kadutu,Sud-Kivu,"ATM Kadutu Bukavu CDF03, Avenue Osso, Q. KASALI C. KADUTU",CDF,1,,1.0
+ATMs,325,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM INTERFINA CDF 23487, Bld du 30 Juin C/Gombe",CDF,1,,1.0
+ATMs,326,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM Rond Point Ngaba CDFAvenue de la FOIREN° 2 Q.Rhigini Commune de LEMBA,CDF,1,,1.0
+ATMs,327,Rawbank,Rawbank,True,Mbandaka,Équateur,"ATM MBANDAKA CDFAv, LIBERATION n°11 Q/MANDENGA C/MBANDAKA",CDF,1,,1.0
+ATMs,328,Rawbank,Rawbank,True,Kwilu Ngongo,Kongo Central,ATM Kwilu Cite CDFenceinte de la compagnie sucrière de kwilu ngongo,CDF,1,,1.0
+ATMs,329,Rawbank,Rawbank,True,Kinkanda,Kongo Central,ATM Kikanda CDF1182 route kinkanda c/ Matadi,CDF,1,,1.0
+ATMs,330,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM BON MARCHE CDF261 AV, FLAMBEAU Q/BON MARCHE",CDF,1,,1.0
+ATMs,331,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM BANDAL CDFav, KASA-VUBU croisement BAKAYAWU",CDF,2,,1.0
+ATMs,332,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM BAYAKA CDFav,KASA-VUBU croisement BIRMANIE",CDF,1,,1.0
+ATMs,333,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM PSARO-VILLE CDF26,Av, basiliqu Sainte Marie,C/Kenya",CDF,1,,1.0
+ATMs,334,Rawbank,Rawbank,True,Butembo,Nord-Kivu,"ATM Butembo CDF29472, Av. Président de la République, Q/ Kambali, C/ Vulumba",CDF,1,,1.0
+ATMs,335,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM KOLWEZI CDF58, Av Kamba/Kolwezi",CDF,1,,1.0
+ATMs,336,Rawbank,Rawbank,True,Watsa,Haut-Uélé,"ATM WATSA CDFQ/Résidentielle,  Cité de Watsa",CDF,1,,1.0
+ATMs,337,Rawbank,Rawbank,True,Kinshasa,Kinshasa,CDFKinshasa,CDF,1,,1.0
+ATMs,338,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM HUILLERIE CDF160,Av Tshuapa, C/KINSHASA",CDF,1,,1.0
+ATMs,339,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM GPM MWANGEJI CDFCommune Manika,route Likasi,station GPM",CDF,1,,1.0
+ATMs,340,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM UNIKIN CDFEnceinte de l'UNIKIN ,Q/mbanza_lemba C/Lemba",CDF,1,,1.0
+ATMs,341,Rawbank,Rawbank,True,Lodja,Sankuru,ATM LODJA CDFAvenue boulevard de la revolution n°4,CDF,1,,1.0
+ATMs,342,Rawbank,Rawbank,True,Manono,Tanganyika,"ATM MANONO CDF294,avenue de la plaine route de l'aeroport ,dans la cite de manono",CDF,1,,1.0
+ATMs,343,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM VICTOIRE CDF 201, Croisement des Av. eyala&Kasavubu",CDF,1,,1.0
+ATMs,344,Rawbank,Rawbank,True,Masimanimba,Kwilu,"ATM MASIMANIMBA CDF07,route de kiwit sur la nationale N 1 Q/kangamiesi C/MASI-Manimba",CDF,1,,1.0
+ATMs,345,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM DGI LUB CDF12, Av Sendwe Enceinte de la DGI C/Lubumbashi",CDF,1,,1.0
+ATMs,346,Rawbank,Rawbank,True,Kipushi,Haut-Katanga,"ATM KIPUSHI CDF91,Av Sendwe C/L'shi",CDF,1,,1.0
+ATMs,347,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM MATETE CDFavenue TOMBA C/MATETE,CDF,1,,1.0
+ATMs,348,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM HYPERPSARO CDF_217,chaussée laurent desiré Kabila commune de lubumbashi",CDF,1,,1.0
+ATMs,349,Rawbank,Rawbank,True,Bumba,Mongala,"ATM BUMBA CDF52 avenue Mobutu ,bumba",CDF,1,,1.0
+ATMs,350,Rawbank,Rawbank,True,Mbanza Ngungu,Kongo Central,ATM MBAZA-NGUNGU CDF112 MOBUTU /MBANZA NGUNGU,CDF,1,,1.0
+ATMs,351,Rawbank,Rawbank,True,Gemena,Sud-Kivu,"ATM GEMENA CDF348 ,avenue Mobutu Quartier congo commune de labo",CDF,1,,1.0
+ATMs,352,Rawbank,Rawbank,True,Isiro,Haut-Uélé,"ATM ISIRO CDFISIRO/28av.boulevard Mobutu.Q,telv C/Kupa/Haut Uelé.",CDF,1,,1.0
+ATMs,353,Rawbank,Rawbank,True,Likasi,Haut-Katanga,"ATM LIKASI CDF 232, Av MamaYemo/Likasi",CDF,1,,1.0
+ATMs,354,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM CITE VERTE CDFCroisement route matadi et triangle,CDF,1,,1.0
+ATMs,355,Rawbank,Rawbank,True,Bandundu,Kwilu,ATM BANDUNDU CDFAvenue MUTIMA 7 Q/SALONGO C/BASOKO,CDF,1,,1.0
+ATMs,356,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM PALAIS DU PEUPLE CDFRez des chaussée du batiment palais du peuple Blvd triomphal C/ Lingwala,CDF,1,,1.0
+ATMs,357,Rawbank,Rawbank,True,Mbuji-Mayi,Kasaï Oriental,"ATM RAWBANK MBUJI MAYI CDF204, Place de la coopération C/ Kanshi",CDF,1,,1.0
+ATMs,358,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM ROTANA CDF88,croisement des ave,de la justice et Ouganda C/Gombe",CDF,1,,1.0
+ATMs,359,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM MIKUBA CDF 13569,av kasavubu, batiment MIKUBA,Q/biashara,C/manika,P/lualaba",CDF,1,,1.0
+ATMs,360,Rawbank,Rawbank,True,Tshela,Kongo Central,ATM TSHELA CDF68 av .MAKUMBU Q / KABILA centre commerciale/ TSHELA,CDF,1,,1.0
+ATMs,361,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM COMMERCE CDF39 av du commerce C/Gombe,CDF,1,,1.0
+ATMs,362,Rawbank,Rawbank,True,Doko,Haut-Uélé,ATM DOKO CDFDOKO/DOKO/Quartier LEBERUN CITE DE DURBA,CDF,1,,1.0
+ATMs,363,Rawbank,Rawbank,True,Kambove,Haut-Katanga,"ATM KAMBOVE CDF218 ,ave Mobutu Q/C /Makomeneo cite kambove",CDF,1,,1.0
+ATMs,364,Rawbank,Rawbank,True,Goma,Nord-Kivu,ATM ILLICO STORE GOMA CDF,CDF,1,,1.0
+ATMs,365,Rawbank,Rawbank,True,Mbandaka,Équateur,ATM COBIL MBANDAKA CDFAV. BONSOMI N° C/WANGATA STATION COBIL,CDF,1,,1.0
+ATMs,366,Rawbank,Rawbank,True,Bunia,Ituri,"ATM BUNIA CDF 205,avenue Ituri Q/ Lumumba",CDF,1,,1.0
+ATMs,367,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM PLACE DES EVOLUER CDF,CDF,1,,1.0
+ATMs,368,Rawbank,Rawbank,True,Matadi,Kongo Central,ATM MATADI LABORNE CDF07 avenue dumbi-masinga C/ Matadi quartier ville haute,CDF,1,,1.0
+ATMs,369,Rawbank,Rawbank,True,Moanda,Kongo Central,ATM MOANDA CITE CDF04 30JUIN / MUANDA VILLE,CDF,1,,1.0
+ATMs,370,Rawbank,Rawbank,True,Lusambo,Sankuru,"ATM LUSAMBO CDF1227, croisment des av,du Sankuru et de la révolution",CDF,1,,1.0
+ATMs,371,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM M'SIRI CDF190B Bl d M'siri Q/industriel C/Kampemba,CDF,1,,1.0
+ATMs,372,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM KOLWEZI RETAIL_1 CDF59,av kamba q/ Biashara C/Dilala",CDF,1,,1.0
+ATMs,373,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM MULYCAP CDF,CDF,1,,1.0
+ATMs,374,Rawbank,Rawbank,True,Lodja,Sankuru,ATM LODJA CDF24 boulevard de la révolution centre commerciale,CDF,1,,1.0
+ATMs,375,Rawbank,Rawbank,True,Mahagi,Ituri,"ATM MAHAGI CDF05,avenue de la jeunesse Q/Angirajo C/ Mamba",CDF,1,,1.0
+ATMs,376,Rawbank,Rawbank,True,Lufu,Kongo Central,ATM LUFU CDFfrontiere RDC -Angola (locaux DGM),CDF,1,,1.0
+ATMs,377,Rawbank,Rawbank,True,Likasi,Haut-Katanga,ATM KPM LIKASI CDF,CDF,1,,1.0
+ATMs,378,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM SIEGE KINSHASA USD3487, Bld du 30 Juin C/Gombe",USD,1,1.0,
+ATMs,379,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM LUBUMBASHI USD91, av. Sendwe, Q/Makutano, C/Lshi",USD,1,1.0,
+ATMs,380,Rawbank,Rawbank,True,Matadi,Kongo Central,"ATM MATADI USD13,Av Major Vangu C/Mtd",USD,1,1.0,
+ATMs,381,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM LIMETE KINSHASA7è rue Bld Lumumba C/Limete,USD,1,1.0,
+ATMs,382,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM LA-COURRONNE USD 121, Av Bandundu C/Gombe",USD,1,1.0,
+ATMs,383,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM CITE VERTE USDCroisement route matadi et triangle,USD,1,1.0,
+ATMs,384,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM UTEX USDAv Colonel Mondjiba/Utexafrica,USD,1,1.0,
+ATMs,385,Rawbank,Rawbank,True,Tenke,Lualaba,ATM TENKE FUNGURME AGENCE USDRoute de kolwezi,USD,1,1.0,
+ATMs,386,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM SAINT LUC KINSHASA USDAv Colonel M'PIA n°2 C/Ngaliema,USD,1,1.0,
+ATMs,387,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM ENGEN Kimpwanza USDCroisement av. victoire et bayaka C/KASA-VUBU,USD,1,1.0,
+ATMs,388,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM STATION COBIL DILUKACroismt Av. kasa-vubu & Enseignement C/Kasa-Vubu,USD,1,1.0,
+ATMs,389,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM BONGOLOCroismt Av. Université & Bongolo C/ Kalamu,USD,1,1.0,
+ATMs,390,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM ATRIUM USD66,Avenue LUKUSA  Kinshasa / Gombe",USD,1,1.0,
+ATMs,391,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM SIEGE KINSHASA USD 23487, Bld du 30 Juin C/Gombe",USD,1,1.0,
+ATMs,392,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM M'SIRI USD190B Bl d M'siri Q/industriel C/Kampemba,USD,1,1.0,
+ATMs,393,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM Hotel de Ville 3 AgenceRue du marché N°09/C C/GOMBE,USD,1,1.0,
+ATMs,394,Rawbank,Rawbank,True,Kimpese,Kongo Central,ATM Agence Kimpese USD2 bis/Avenue songololoQ/ Masamuna C / kimpese,USD,1,1.0,
+ATMs,395,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM AIRPORT N'DJILI Guichet Avance USDAéroport International de N'Djili,USD,1,1.0,
+ATMs,396,Rawbank,Rawbank,True,Bandundu,Kwilu,ATM Bandundu USDAvenue MUTIMA 7 Q/SALONGO C/BASOKO,USD,1,1.0,
+ATMs,397,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM Kolwezi Agence59,av kamba,Q/biashara, C/Manika,V/kolwezi,P/Lualaba",USD,1,1.0,
+ATMs,398,Rawbank,Rawbank,True,Moanda,Kongo Central,"ATM Moanda AgenceAv, du 30 Juin N°4 Moanda/ville",USD,1,1.0,
+ATMs,399,Rawbank,Rawbank,True,Likasi,Haut-Katanga,"ATM Likasi Agence32, Av MamaYemo/Likasi",USD,1,1.0,
+ATMs,400,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM UNILU 1 Agence USDHome 10 cités UNILU Route Kassapa Lubumbashi,USD,1,1.0,
+ATMs,401,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM UNILU 2 Agence USDHome 10 cités UNILU Route Kassapa Lubumbashi,USD,1,1.0,
+ATMs,402,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Agence CONSULAT USD84, av Sendwe, Q/Makutano, C/Lshi",USD,1,1.0,
+ATMs,403,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM Agence DGI USD12, Av Sendwe Enceinte de la DGI C/Lubumbashi",USD,1,1.0,
+ATMs,404,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM ENGEN MATETE USDAv, Kwenge N° 45 Q.KWENGE C/MATETE",USD,1,1.0,
+ATMs,405,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM AGENCE UPC USDCroisement Libération et victoire,USD,1,1.0,
+ATMs,406,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM MUMI KOLWEZI USDConcession MUTANDA-MINING Cité LUALABA,USD,1,1.0,
+ATMs,407,Rawbank,Rawbank,True,Mahagi,Ituri,ATM MAHAGI USDcentre ville de MAHAGI,USD,1,1.0,
+ATMs,408,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM Grand Hotel USDAvenue BATETELA N°4 C/GOMBE,USD,1,1.0,
+ATMs,409,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM Airport Lubumbashi USDAéroport de LUANO L'SHI,USD,1,1.0,
+ATMs,410,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM Chemaf USD 1144 avenue USOKE, Commune KAMPEMBA",USD,1,1.0,
+ATMs,411,Rawbank,Rawbank,True,Goma,Kongo Central,ATM Agence Goma Ancien USDAv Blvd Kanyamuhanga N°29/09 C/GOMA RDC,USD,1,1.0,
+ATMs,412,Rawbank,Rawbank,True,Kisanga,Haut-Katanga,"ATM Agence Kisanga USD598, Route K'Lesa, Q/Kisanga, C/annexe",USD,1,1.0,
+ATMs,413,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Agence Belair USD1669,chaussée de kasenga,c/kampemba LUBUMBASHI",USD,1,1.0,
+ATMs,414,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM SELECT MALL USD6133,av colonnel Lukusa C/Gombe",USD,1,1.0,
+ATMs,415,Rawbank,Rawbank,True,Tenke,Lualaba,ATM TFM SITE USDCAMP BRAVO TFM fungurume,USD,1,1.0,
+ATMs,416,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM Agence Golf USD1 Av des Roches Q.GOLF Commune de Lumbumbashi,USD,1,1.0,
+ATMs,417,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM PRODIMPEX USD905,Av, basonge,quartier Kafubu,C/kamalondo",USD,1,1.0,
+ATMs,418,Rawbank,Rawbank,True,Kinkanda,Kongo Central,ATM KIKANDA USD1182 route kinkanda c/ Matadi,USD,1,1.0,
+ATMs,419,Rawbank,Rawbank,True,Boma,Kongo Central,ATM Agence Boma USDAv Mankunku N°34 C/NZADI,USD,1,1.0,
+ATMs,420,Rawbank,Rawbank,True,Kasumbalesa,Haut-Katanga,ATM Agence Kasumbalesa USDConcession DGDA/ Bureaux Administratifs PACIFIC TRADING C/Kasumbalesa KATANGA-RDC,USD,1,1.0,
+ATMs,421,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM Minafet-Guichet Avance USDN°1 Place de l'Indépendance Ministeres des Affaires Etrangères,USD,1,1.0,
+ATMs,422,Rawbank,Rawbank,True,Bunia,Ituri,ATM Agence Bunia USDBlvd Av ITURI N° 5 Ville de BUNIA C/BUNIA,USD,1,1.0,
+ATMs,423,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM Golf Club Lubumbashi USD1 Av des Roches Q.GOLF Commune de Lumbumbashi,USD,1,1.0,
+ATMs,424,Rawbank,Rawbank,True,Kakanda,Kongo Central,ATM Agence Kakanda USDAvenue des Usines q. N'Sele Cité et Commune KAKANDA,USD,1,1.0,
+ATMs,425,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM UPN Agence USDAvenue L-D KABILA UPN Commune NGALIEMA,USD,1,1.0,
+ATMs,426,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM GUICHET ILLICO USDConcession KIN MAZIER,USD,1,1.0,
+ATMs,427,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Food Market Q1 USD13, boulevard LUMUMBA,C/MASINA",USD,1,1.0,
+ATMs,428,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Agence Huilerie USD160,Av Tshuapa, C/KINSHASA",USD,1,1.0,
+ATMs,429,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM Rond Point Ngaba USDAvenue de la FOIREN° 2 Q.Rhigini Commune de LEMBA,USD,2,2.0,
+ATMs,430,Rawbank,Rawbank,True,Bukavu,Sud-Kivu,ATM Agence Bukavu USDAv Patrice-Emery LUMUMBA N°105 C/IBANDA BUKAVU-RDC,USD,1,1.0,
+ATMs,431,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM US Embassy USDAMBASSADE USA RDC,USD,1,1.0,
+ATMs,432,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Agence Ndjili USD28, Crois Blvd Lumumba&Av. mazi, Q. 12, C/Ndjili",USD,1,1.0,
+ATMs,433,Rawbank,Rawbank,True,Mbandaka,Équateur,"ATM Mbandaka USDAv, LIBERATION n°11 Q/MANDENGA C/MBANDAKA",USD,1,1.0,
+ATMs,434,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Rond Point Victoire101, Croisement des Av. eyala&Kasavubu",USD,1,1.0,
+ATMs,435,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM UNIKIN USDEnceinte de l'UNIKIN ,Q/mbanza_lemba C/Lemba",USD,1,1.0,
+ATMs,436,Rawbank,Rawbank,True,Kasindi,Nord-Kivu,"ATM KASINDI USDCrisement des Av. Les marché et Lwanzo, Q. Majengo",USD,1,1.0,
+ATMs,437,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM KAMOTO KOLWEZI USDConcession KCC,USD,1,1.0,
+ATMs,438,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM MIKUBA 6Concession BOSS Maining,USD,1,1.0,
+ATMs,439,Rawbank,Rawbank,True,Butembo,Nord-Kivu,"ATM Agence Butembo9472, Av. Président de la République, Q/ Kambali, C/ Vulumba",USD,1,1.0,
+ATMs,440,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Monishop14, Av. kasa-Vubu, C/Kintambo Concession Monishop",USD CDF,2,1.0,1.0
+ATMs,441,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Shoprite11268, Av. de l'OUA Complex GB C/ Ngaliema",USD,1,1.0,
+ATMs,442,Rawbank,Rawbank,True,Kipushi,Haut-Katanga,"ATM KIPUSHI USD84, av Lumumba, Bloc Safricas, Kamarenge, Kipushi",USD,1,1.0,
+ATMs,443,Rawbank,Rawbank,True,Lusambo,Sankuru,ATM Lusambo USDAVENUE DE REVOLUTION N°1227,USD,1,1.0,
+ATMs,444,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM KINSUKA01, Av. de l'école, Q/ Kinsuka C/ Ngaliema Concession BRIKIN",USD,1,1.0,
+ATMs,445,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM CONGO FLEUVE HOTEL USDAV, colonel tshatshi",USD,1,1.0,
+ATMs,446,Rawbank,Rawbank,True,Beni,Nord-Kivu,"ATM Agence BENI USD24, Av. Blvd Nyamwisi Q/ Résidentiel Commune de BUNGULU",USD,1,1.0,
+ATMs,447,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM LA COURONNE USD21, Av Bandundu C/Gombe",USD,1,1.0,
+ATMs,448,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM Kintambo USD121, Av.Bolemba Q/ Babylone Kinshasa/RDC",USD,1,1.0,
+ATMs,449,Rawbank,Rawbank,True,Bukavu,Sud-Kivu,"ATM Place Mulamba Bukavu USD08, AV Mimosa Q/Nyalukemba C/IBANDA ville de Bukavu",USD,1,1.0,
+ATMs,450,Rawbank,Rawbank,True,Sakania,Haut-Katanga,"ATM Agence Sakania USDN°45 Route Kishiba territoire de Sakania, cité de Kasumbalesa/ Katanga",USD,1,1.0,
+ATMs,451,Rawbank,Rawbank,True,Kalemie,Tanganyika,"ATM KALEMI USDConcession DGDA KALEMIE,16, av de la révolution C/Lac-kalemie",USD,1,1.0,
+ATMs,452,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM KCC Luilu USDCONCESSION KCC LUILU,USD,1,1.0,
+ATMs,453,Rawbank,Rawbank,True,Goma,Nord-Kivu,ATM RAWBANK MAFRICOM USDCONCESSION MAFRICOM,USD,1,1.0,
+ATMs,454,Rawbank,Rawbank,True,Goma,Nord-Kivu,ATM Agence Goma USD 2Av Blvd Kanyamuhanga N°29/09 C/GOMA RDC,USD,1,1.0,
+ATMs,455,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM Alilac USDSUPER MARCHE ALILAC,USD,1,1.0,
+ATMs,456,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM HYPERPSARO USD26,Av, basiliqu Sainte Marie,C/Kenya",USD,1,1.0,
+ATMs,457,Rawbank,Rawbank,True,Doko,Haut-Uélé,ATM Agence Doko USD 1CONCESSION KIBAL mainning district de DOKO,USD,1,1.0,
+ATMs,458,Rawbank,Rawbank,True,Doko,Haut-Uélé,ATM RAWBANK DOKO 2 USDCONCESSION KIBAL mainning district de DOKO,USD,1,1.0,
+ATMs,459,Rawbank,Rawbank,True,Tenke,Lualaba,"ATM TENKE FUNGURME USD 2concession TFM, cité de FUNGURUME",USD,1,1.0,
+ATMs,460,Rawbank,Rawbank,True,Likasi,Haut-Katanga,"ATM LASCALA Likasi USDCOMMUNE DE LIKASI, avenue de la mine",USD,1,1.0,
+ATMs,461,Rawbank,Rawbank,True,Bukavu,Sud-Kivu,"ATM Hotel Panorama Bukavu USD86 av patrice emery Lumumba C/ DIBANDA,HOTEL PANORAMA",USD,1,1.0,
+ATMs,462,Rawbank,Rawbank,True,Bukavu,Sud-Kivu,"NAMOYA USDCITE DE NAMOYA, société NAMOYA mainning",USD,1,1.0,
+ATMs,463,Rawbank,Rawbank,True,Kimpese,Kongo Central,ATM PPCB USDCONSESSION USINE PPC / B,USD,1,1.0,
+ATMs,464,Rawbank,Rawbank,True,Lufu,Kongo Central,"ATM LUFU USDFrontière RDC/ANGOLA,cité de LUFU",USD,1,1.0,
+ATMs,465,Rawbank,Rawbank,True,Mbuji-Mayi,Kasaï Oriental,ATM Agence Mbuji-Mayi USDBoulevard LDK  47  MBUJIMAYI / DIULU,USD,1,1.0,
+ATMs,466,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM UAC Kolwezi USD862,boulevard LDK,c/MANIKA",USD,1,1.0,
+ATMs,467,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM ROTANA USDcentre kimbanguiste,croisement saio/force publique",USD,1,1.0,
+ATMs,468,Rawbank,Rawbank,True,Tshela,Kongo Central,"ATM TSHELA USDAv, MAKUMBU N° 68 Q/KABILA",USD,1,1.0,
+ATMs,469,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM ISC USD1006560000000,USD,1,1.0,
+ATMs,470,Rawbank,Rawbank,True,Yema,Kongo Central,"ATM Yema Frontier USDfrontière RDC/ANGOLA,cité de YEMA",USD,1,1.0,
+ATMs,471,Rawbank,Rawbank,True,Kwilu Ngongo,Kongo Central,ATM Kwilu Cite USDenceinte de la compagnie sucrière de kwilu ngongo,USD,1,1.0,
+ATMs,472,Rawbank,Rawbank,True,Lodja,Sankuru,ATM Lodja USDAvenue boulevard de la revolution n°4,USD,1,1.0,
+ATMs,473,Rawbank,Rawbank,True,Inga,Kongo Central,ATM INGA USDenceinte du barrage hydroelectrique de INGA,USD,1,1.0,
+ATMs,474,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM Matete USDavenue TOMBA C/MATETE,USD,1,1.0,
+ATMs,475,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM ILLICO 30 JUIN USDGaleries Albert, Bld du 30 Juin C/Gombe",USD,1,1.0,
+ATMs,476,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM New Airport Euroenceinte de l'aerogard de l'aeroport international de ndjili,USD,1,1.0,
+ATMs,477,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM BON MARCHE USD261 AV, FLAMBEAU Q/BON MARCHE",USD,1,1.0,
+ATMs,478,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM BAYAKA USDAV,KASA-VUBU croisement BIRMANIE",USD,1,1.0,
+ATMs,479,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM 1ER MALL USD6133 av, LUKUSA",USD,1,1.0,
+ATMs,480,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM ENGEN De bon homme USD156 Boulevard Lumumba Q/Marais,USD,1,1.0,
+ATMs,481,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM ENGEN Salongo USD9053 croisement avenue by-pass et wabi,USD,1,1.0,
+ATMs,482,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM ENGEN Masanga-Mbila USD21406 avenue By-pass Q/Masanga Mbila,USD,1,1.0,
+ATMs,483,Rawbank,Rawbank,True,Matadi Ictsi,Kongo Central,"ATM GUICHET ICTSI USD02 mienzi Kiaku cellule OEBK, Q/Ville haute C/Matadi",USD,1,1.0,
+ATMs,484,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM BANDAL USDav, KASA-VUBU croisement BAKAYAWU",USD,1,1.0,
+ATMs,485,Rawbank,Rawbank,True,Sakania,Haut-Katanga,"ATM SAKANIA - FRONTIER USDN°45 Route Kishiba territoire de Sakania, cité de Kasumbalesa/ Katanga",USD,1,1.0,
+ATMs,486,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM CTC USDEnceinte MALL CTC, GOMBE",USD,1,1.0,
+ATMs,487,Rawbank,Rawbank,True,Mbanza Ngungu,Kongo Central,ATM MBANZA-NGUNGU USD112 av Mobutu Cité de MBANZA NGUNGU,USD,1,1.0,
+ATMs,488,Rawbank,Rawbank,True,Isiro,Haut-Uélé,"ATM Agence ISIRO USD04, Boulevard Mobutu, Q/Poko, C/Kupa",USD,1,1.0,
+ATMs,489,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM GPM CITE USDAv, Lusambo commune Manika,station GPM",USD,1,1.0,
+ATMs,490,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM MWANGEJI USDCommune Manika,route Likasi,station GPM",USD,1,1.0,
+ATMs,491,Rawbank,Rawbank,True,Tenke,Lualaba,ATM BRAVO 2 USDRoute de kolwezi,USD,1,1.0,
+ATMs,492,Rawbank,Rawbank,True,Manono,Tanganyika,ATM MANONO USD294 avenue de la plaine route de l'aeroport dans la cite de manono,USD,1,1.0,
+ATMs,493,Rawbank,Rawbank,True,Likasi,Haut-Katanga,"ATM COMMUS USD27 ,ave Lumumba C/Likasi",USD,1,1.0,
+ATMs,494,Rawbank,Rawbank,True,Kikwit,Kwilu,"ATM KIKWIT USD07,route de kiwit sur la nationale N 1 Q/kangamiesi C/MASI-Manimba",USD,1,1.0,
+ATMs,495,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM METALKOL USDMetalkol SA(-10,651,25,426)",USD,1,1.0,
+ATMs,496,Rawbank,Rawbank,True,Kamoa,Lualaba,ATM_KAMOA_USD 1site kamoa kakule mine north office,USD,1,1.0,
+ATMs,497,Rawbank,Rawbank,True,Kamoa,Lualaba,ATM KAMOA USD 2site kamoa kakule mine north office,USD,1,1.0,
+ATMs,498,Rawbank,Rawbank,True,Gemena,Sud-Ubangi,"ATM GEMENA USD348 ,avenue Mobutu Quartier congo commune de labo",USD,1,1.0,
+ATMs,499,Rawbank,Rawbank,True,Bumba,Mongala,"ATM BUMBA_USD52 avenue Mobutu ,bumba",USD,1,1.0,
+ATMs,500,Rawbank,Rawbank,True,Kalemie,Tanganyika,ATM KALEMIE USD 2Concession DGDA KALEMIE,USD,1,1.0,
+ATMs,501,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM TOP MARKET_LUBUMBASHI USDN° 7446 Av Kasavubu Q /Kiwele Commune de Lubumbashi,USD,1,1.0,
+ATMs,502,Rawbank,Rawbank,True,Likasi,Haut-Katanga,"ATM LIKASI USD 232, Av MamaYemo/Likasi",USD,1,1.0,
+ATMs,503,Rawbank,Rawbank,True,Tenke,Lualaba,ATM TFM USD 3Route de kolwezi,USD,1,1.0,
+ATMs,504,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM RAWBANK LIGUE USDN° 275/255 du croisements des Avenues Chaussé Laurent Désiré Kabila et Kasavubu.,USD,1,1.0,
+ATMs,505,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM GPM METEO USDRoute Faustin Golf météo,USD,1,1.0,
+ATMs,506,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM RUASHI EXPRESS USDN°28 Av Colonel Tshatshi Q/II Commune de la Ruashi,USD,1,1.0,
+ATMs,507,Rawbank,Rawbank,True,Kadutu,Sud-Kivu,ATM KADUTU USD03 av Osso Q/ Kasali C/ Kadutu,USD,1,1.0,
+ATMs,508,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM MIKUBA USD 13569,av kasavubu, batiment MIKUBA,Q/biashara,C/manika,P/lualaba",USD,1,1.0,
+ATMs,509,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM PALAIS DU PEUPLE USDM883+GFR, Lingwala, Kinshasa, République démocratique du, Kinshasa",USD,1,1.0,
+ATMs,510,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM MIKUBA USD 23569,av kasavubu, batiment MIKUBA,Q/biashara,C/manika,P/lualaba",USD,1,1.0,
+ATMs,511,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM MIKUBA USD 33569,av kasavubu, batiment MIKUBA,Q/biashara,C/manika,P/lualaba",USD,1,1.0,
+ATMs,512,Rawbank,Rawbank,True,Doko,Haut-Uélé,ATM Doko Kibali USDDOKO/Quartier LEBERUN CITE DE DURBA,USD,1,1.0,
+ATMs,513,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM COMMERCE USD39 av du commerce C/Gombe,USD,1,1.0,
+ATMs,514,Rawbank,Rawbank,True,Kambove,Haut-Katanga,"ATM KAMBOVE USD218 ,ave Mobutu Q/C /Makomeneo cite kambove",USD,1,1.0,
+ATMs,515,Rawbank,Rawbank,True,Goma,Nord-Kivu,ATM ILLICO STORE GOMA USD,USD,1,1.0,
+ATMs,516,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM GOLF DEPOSIT USD 201, av des roches Q/ golf C/lubumbashi",USD,1,1.0,
+ATMs,517,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM BELAIR USD DEPOSITRDC LUBUMBASHI BELAIR AGENCE,USD,1,1.0,
+ATMs,518,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM SICOMINES USD,USD,1,1.0,
+ATMs,519,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM SHOPRITE GOLF USDN° 34376 Av Munua Q/Golf Munua Commune de Lubumbashi,USD,1,1.0,
+ATMs,520,Rawbank,Rawbank,True,Kasumbalesa,Haut-Katanga,ATM RAWSUR KASUMBALESA USDsite guichet unique wisky DGDA route de kasumbalesa,USD,1,1.0,
+ATMs,521,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM PLACE DES EVOLUER USD,USD,1,1.0,
+ATMs,522,Rawbank,Rawbank,True,Moanda,Kongo Central,ATM MOANDA CITE USDDU COEMMERCE,USD,1,1.0,
+ATMs,523,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM AMBASSADE USA USD 2,USD,1,1.0,
+ATMs,524,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,"ATM WANTANSHI USD18, av. Kambove, Q/Kiwele, C/Lshi",USD,1,1.0,
+ATMs,525,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM RABI HOTEL USDN° 154 Route Kipopo Q/ Golf Malela Cmmune de Lubumbashi,USD,1,1.0,
+ATMs,526,Rawbank,Rawbank,True,Watsa,Haut-Uélé,"ATM WATSA USDquartier Résqidentiel ,cité de watsa",USD,1,1.0,
+ATMs,527,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM HDV USD 2 DEPOT09,av ,du marché C/Gombe",USD,1,1.0,
+ATMs,528,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM LACOURONNE USD 3 DEPOT21 ,ave Bandundu C/Gombe",USD,1,1.0,
+ATMs,529,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM DEPOSIT USD VICTOIRE01, av eyala Q/Kinshasa C/ Kasa-vubu",USD,1,1.0,
+ATMs,530,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM DEPOSIT BANDAL USD128,croissment des av,Kasa-vubu C/bandalungwa",USD,1,1.0,
+ATMs,531,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM DEPOSIT R.P NGABA USD02,av de la foire Q/Righini C/lemba",USD,1,1.0,
+ATMs,532,Rawbank,Rawbank,True,Kinshasa,Kinshasa,"ATM DEPOSIT LIMETE USD7 eme rue ,place commerciale petit boulevard de limete",USD,1,1.0,
+ATMs,533,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM KOLWEZI RETAIL 5 USD59,av kamba q/ Biashara C/Dilala",USD,1,1.0,
+ATMs,534,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM CONNEX AFRICA USD,USD,1,1.0,
+ATMs,535,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM M'SIRI TEXACO190B Bl d M'siri Q/industriel C/Kampemba,USD,1,1.0,
+ATMs,536,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM KOLWEZI RETAIL 1 USD59,av kamba q/ Biashara C/Dilala",USD,1,1.0,
+ATMs,537,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM KOLWEZI RETAIL 259,av kamba q/ Biashara C/Dilala",USD,1,1.0,
+ATMs,538,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM KOLWEZI RETAIL 3 USD59,av kamba q/ Biashara C/Dilala",USD,1,1.0,
+ATMs,539,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM KOLWEZI RETAIL 459,av kamba q/ Biashara C/Dilala",USD,1,1.0,
+ATMs,540,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM MULYCAP USD,USD,1,1.0,
+ATMs,541,Rawbank,Rawbank,True,Likasi,Haut-Katanga,ATM LUISHA USD,USD,1,1.0,
+ATMs,542,Rawbank,Rawbank,True,Lubumbashi,Haut-Katanga,ATM GPM PLATEAU USD,USD,1,1.0,
+ATMs,543,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM MIKUBA DEPOT USD3569, av Kasa-vubu Q/ Biashara C/dilala",USD,1,1.0,
+ATMs,544,Rawbank,Rawbank,True,Likasi,Haut-Katanga,ATM LIKASI DEPÔSIT27 av Lumumba C/Likasi,USD,1,1.0,
+ATMs,545,Rawbank,Rawbank,True,Matadi,Kongo Central,"ATM MATADI USD 2 DEPOT13,Av Major Vangu C/Mtd",USD,1,1.0,
+ATMs,546,Rawbank,Rawbank,True,Butembo,Nord-Kivu,"ATM BUTEMBO DEPOT USD9472,av Presidenty de la république Q/Kambali C/ Vulumba",USD,1,1.0,
+ATMs,547,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM CITY WALK USD,USD,1,1.0,
+ATMs,548,Rawbank,Rawbank,True,Likasi,Haut-Katanga,ATM KPM LIKASI USD,USD,1,1.0,
+ATMs,549,Rawbank,Rawbank,True,Kinshasa,Kinshasa,ATM 30 JUIN USD 3 DEPOT3487 Bld du 30 juin C/ gombe,USD,1,1.0,
+ATMs,550,Rawbank,Rawbank,True,Kolwezi,Lualaba,"ATM RETAIL KOLWEZI_CDF 159,av kamba q/ Biashara C/Dilala",CDF,1,,1.0
+ATMs,551,Rawbank,Rawbank,True,Kikwit,Kwilu,"ATM KIKWIT CDF 207,route de kiwit sur la nationale N 1 Q/kangamiesi C/MASI-Manimba",CDF,1,,1.0
+ATMs,552,Rawbank,Rawbank,True,Sendwe,Haut-Katanga,"ATM DEPOSIT WANTANSHI USD91,av Sendwe C/ Lubumbashi",USD,1,1.0,
+ATMs,553,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM CHEMAF MUTOSHI USD,USD,1,1.0,
+ATMs,554,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM DEZIWA USD,USD,1,1.0,
+ATMs,555,Rawbank,Rawbank,True,Kolwezi,Lualaba,ATM LCS KOLWEZI USD,USD,1,1.0,
+ATMs,556,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Av Lumumba United petroleum ,USD,1,1.0,
+ATMs,557,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Lac kipopo alilac ,USD,1,1.0,
+ATMs,558,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Plage Alilac ,USD CDF,2,1.0,1.0
+ATMs,559,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Av de l'église ref école le tanzi,USD,1,1.0,
+ATMs,560,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Karavia,USD,1,1.0,
+ATMs,561,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Route Lumumba/carousel ,USD,2,2.0,
+ATMs,562,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue du 30 juin coin chef Katanga. Arrêt kasapa ,USD,1,1.0,
+ATMs,563,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue du 30 juin coin chef Katanga. Arrêt kasapa ,USD,1,1.0,
+ATMs,564,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Laurent Désiré Kabila dans l'enceinte de chicken inn orange,USD CDF,2,1.0,1.0
+ATMs,565,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue sendwe en face de la Rawbank direction générale ,USD,1,1.0,
+ATMs,566,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,"Avenue kundelungu coin Tshatshi, arrêt succès ",USD CDF,2,1.0,1.0
+ATMs,567,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue kundelungu coin Tshatshi arrêt Express ,USD CDF,2,1.0,1.0
+ATMs,568,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue kundelungu coin Tshatshi arrêt express,USD,1,1.0,
+ATMs,569,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Mulongo dans le bâtiment Hôtel upemba ,USD CDF,2,1.0,1.0
+ATMs,570,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,"Munua terminus golf Faustin, arrêt mashinga.",USD CDF,2,1.0,1.0
+ATMs,571,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Munua terminus golf Faustin arrêt mashinga ,USD CDF,2,1.0,1.0
+ATMs,572,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Terminus golf ,USD CDF,2,1.0,1.0
+ATMs,573,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Terminus golf ,USD CDF,2,1.0,1.0
+ATMs,574,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue tshinyama arrêt hôtel karavia ,USD CDF,2,1.0,1.0
+ATMs,575,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue tshinyama arrêt hôtel karavia sur la route kabulameshe,USD CDF,2,1.0,1.0
+ATMs,576,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue tshinyama arrêt hôtel karavia sur la route kabulameshe ,USD CDF,2,1.0,1.0
+ATMs,577,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue tshinyama arrêt hôtel karavia sur la route kabulameshe ,USD CDF,2,1.0,1.0
+ATMs,578,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Du 30 juin/ kilelabalanda ,USD,1,1.0,
+ATMs,579,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Terminus golf Faustin ,USD,1,1.0,
+ATMs,580,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Boulevard Katuba ,USD,2,2.0,
+ATMs,581,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Biyai prolonger quartier de l'église ,USD,1,1.0,
+ATMs,582,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue sendwe après le bureau de l'udps en face du ministère des finances ,USD,1,1.0,
+ATMs,583,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,En face de cercle hippique ,USD,2,2.0,
+ATMs,584,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Av B52/boulevard katumbi karavia plateau IV ,USD CDF,2,1.0,1.0
+ATMs,585,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Quartier Kalebuka arrêt Apollo ,USD CDF,2,1.0,1.0
+ATMs,586,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,av chaussée  bel air  ref batiment  jambo  mart ,USD,1,1.0,
+ATMs,587,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Lido golf sur avenue ruwe coin avenue kilwa,USD CDF,2,1.0,1.0
+ATMs,588,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue ruwe coin avenue kilwa golf lido ,USD CDF,2,1.0,1.0
+ATMs,589,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Lomami coin avenue des usines ,USD CDF,2,1.0,1.0
+ATMs,590,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue lomami coin avenue des usines ,USD CDF,2,1.0,1.0
+ATMs,591,Equity BCDC,EQUITY BCDC,True,Mbuji Mayi,Kasaï Oriental,"INGA, MLB Dibindi",USD,1,,
+ATMs,592,Equity BCDC,EQUITY BCDC,True,Mbuji Mayi,Kasaï Oriental,"INGA, Mlb Dibindi",USD,1,,
+ATMs,593,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,"Q/ Mvuzi, Référence : ISC Matadi",USD,1,1.0,
+ATMs,594,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,Avenue de la poste entré Port internationale de Matadi,USD,1,1.0,
+ATMs,595,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,"Q/ Ville basse, Référence : Regideso",USD CDF,2,1.0,1.0
+ATMs,596,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,"Ville basse, Référence : Gouvernorat",USD CDF,2,1.0,1.0
+ATMs,597,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,"Nfulu Masaki 11, Q. Ville Haute  voir Hôtel Vive Palace",USD,2,2.0,
+ATMs,598,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,"Ville Haute Kinkanda, référence : Safari en face de l'Agence Air brousse ex Rénové",USD,1,1.0,
+ATMs,599,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,Route Nationale N• 1 entré Port internationale de Matadi. Q. Ville basse,USD,1,1.0,
+ATMs,600,Equity BCDC,EQUITY BCDC,True,Matadi,Kongo Central,"N•10, Avenue Mfulu Massaka, Q. Ville Haute voir hôtel Vive Palace",USD,1,1.0,
+ATMs,601,Equity BCDC,EQUITY BCDC,True,Kisangani,Tshopo,13eme avenue Q/MUSIBASIBA ,USD,1,1.0,
+ATMs,602,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,Bahati energy Route Mushima/quartier golf istm ,USD,1,1.0,
+ATMs,603,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,Congo oil Route Mushima / golf plateau ref : domaine marial,USD,1,1.0,
+ATMs,604,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,Avenue kajama/ quartier biashara ,USD CDF,3,2.0,1.0
+ATMs,605,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,Av Kasa vubu/ Q biashara ,USD CDF,7,4.0,3.0
+ATMs,606,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,"Gpm, Av: Lusanga Q biashara ",USD,1,1.0,
+ATMs,607,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,"Petrosil , Rond Point Mwangeji ",USD,2,2.0,
+ATMs,608,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,Ungu ngandu,USD,1,1.0,
+ATMs,609,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,Rond Point malu ,USD,1,1.0,
+ATMs,610,Equity BCDC,EQUITY BCDC,True,Kolwezi,Lualaba,Rond point Maria polis ,USD,1,1.0,
+ATMs,611,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue de la révolution en face de l'Isp ,USD CDF,2,1.0,1.0
+ATMs,612,Equity BCDC,EQUITY BCDC,True,Goma,Nord-Kivu,"03/02, avenue du Rond Point, Quartier Les Volcans",USD CDF,2,1.0,1.0
+ATMs,613,Equity BCDC,EQUITY BCDC,True,Goma,Nord-Kivu,BLD NYAMWISSI 66,USD CDF,2,1.0,1.0
+ATMs,614,Equity BCDC,EQUITY BCDC,True,Goma,Nord-Kivu,Hôtel serena,USD CDF,2,1.0,1.0
+ATMs,615,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,Nyawera en face du boulangerie pain d'or ,USD CDF,2,1.0,1.0
+ATMs,616,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,Av Patrice Lumumba /en face de la caisse Nationale de sécurité sociale nguba,USD CDF,2,1.0,1.0
+ATMs,617,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,Route d'uvira/ essence vers major vangu,USD CDF,2,1.0,1.0
+ATMs,618,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,Feu rouge/av P E. Lumumba ,USD CDF,2,1.0,1.0
+ATMs,619,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,"En diagonal de la maison communale,av. Place lumumba ",USD CDF,2,1.0,1.0
+ATMs,620,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,Dans l enceinte de l hôpital général de référence de Bukavu ,USD,1,1.0,
+ATMs,621,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,A côté de la first Bank ,USD CDF,2,1.0,1.0
+ATMs,622,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,Panzi / à l'hôpital de panzi,USD CDF,2,1.0,1.0
+ATMs,623,Equity BCDC,EQUITY BCDC,True,Bukavu,Sud-Kivu,Panzi/ en face de l'hôpital général de référence de panzi,USD CDF,2,1.0,1.0
+ATMs,624,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,Avenue sendwe après le bureau de l'udps en face du ministère des finances ,USD,1,1.0,
+ATMs,625,Equity BCDC,EQUITY BCDC,True,Lubumbashi,Haut-Katanga,av chaussée  bel air  ref batiment  jambo  mart ,USD,1,1.0,
+ATMs,626,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard lumuba/quartier 1Food market,USD CDF,2,1.0,1.0
+ATMs,627,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Hôpital de Sana sur 24/novembre Station total,USD CDF,2,1.0,1.0
+ATMs,628,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,S&k En diagonale de la station Engen ,USD,1,1.0,
+ATMs,629,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,"Log,Route Matadi
+Réf entré masikita",CDF,1,,1.0
+ATMs,630,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,"Sk Route Matadi
+Av/okito",USD CDF,3,2.0,1.0
+ATMs,631,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Route de Matadi,USD CDF,3,2.0,1.0
+ATMs,632,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,"Route de Matadi
+Delvaux",USD CDF,2,1.0,1.0
+ATMs,633,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Centre supérieur,CDF,1,,1.0
+ATMs,634,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Chk,USD CDF,2,1.0,1.0
+ATMs,635,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Route poid lourd arrêt TP ,USD CDF,2,1.0,1.0
+ATMs,636,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Debonome ,USD CDF,2,1.0,1.0
+ATMs,637,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard lumuba/ entrée route abbatoir.,USD,3,3.0,
+ATMs,638,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard lumuba/pascal,USD,1,1.0,
+ATMs,639,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Lemba Terminus,USD CDF,2,1.0,1.0
+ATMs,640,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Lemba super,USD CDF,2,1.0,1.0
+ATMs,641,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Croisement huilerie /boulevard,USD CDF,2,1.0,1.0
+ATMs,642,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Av/kabinda,CDF,1,,1.0
+ATMs,643,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Place ste Thérèse/quartier 5,USD,1,1.0,
+ATMs,644,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Entrée Ndjili quartier 1,USD CDF,2,1.0,1.0
+ATMs,645,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Rond-point kimpwanza,USD CDF,3,2.0,1.0
+ATMs,646,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Mateté Debonhomme,USD CDF,2,1.0,1.0
+ATMs,647,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Mateté,USD CDF,2,1.0,1.0
+ATMs,648,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard lumuba,USD,1,1.0,
+ATMs,649,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard lumuba/pont kinkole,USD,1,1.0,
+ATMs,650,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Arret dépôt sur route by passe ,USD,1,1.0,
+ATMs,651,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Université UCC ,USD CDF,3,2.0,1.0
+ATMs,652,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Matadikibala ,USD CDF,3,2.0,1.0
+ATMs,653,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Terminus mitendi ,USD CDF,2,1.0,1.0
+ATMs,654,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Mitendi pacific palace ,USD,1,1.0,
+ATMs,655,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Route Matadi ,USD CDF,2,1.0,1.0
+ATMs,656,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Commercial,USD CDF,2,1.0,1.0
+ATMs,657,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard du 30juin,USD CDF,3,2.0,1.0
+ATMs,658,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,"Gombe
+Réf :rotana",USD CDF,2,1.0,1.0
+ATMs,659,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard du 30 juin,USD CDF,2,1.0,1.0
+ATMs,660,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,"Av/kasavubu
+C/kintambo",USD CDF,2,1.0,1.0
+ATMs,661,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station Log ATM Sport,USD,1,1.0,
+ATMs,662,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Saio en face de citywalk non loin de la boulangerie maman poto,USD CDF,2,1.0,1.0
+ATMs,663,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Bayaka en face de Sonahydroc ,USD CDF,2,1.0,1.0
+ATMs,664,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Rond-point bongolo ,USD CDF,2,1.0,1.0
+ATMs,665,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Rond-point kapela,USD,1,1.0,
+ATMs,666,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Avenue kasavubu/victoire,USD,1,1.0,
+ATMs,667,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Avenue victoire,USD CDF,2,1.0,1.0
+ATMs,668,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Avenue universite/kapela,USD,1,1.0,
+ATMs,669,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Avenue universite/YOLO medical,USD,1,1.0,
+ATMs,670,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Bomarché,USD CDF,2,1.0,1.0
+ATMs,671,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Niangwe ,USD,1,1.0,
+ATMs,672,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Isau,USD CDF,2,1.0,1.0
+ATMs,673,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Blvd 30juin-Mandela,USD CDF,2,1.0,1.0
+ATMs,674,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Faden House,USD CDF,2,1.0,1.0
+ATMs,675,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Fonction publique,USD CDF,2,1.0,1.0
+ATMs,676,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Boulevard sendwe/24 mai,USD,1,1.0,
+ATMs,677,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Avenue Gambela/marché gambela,USD CDF,2,1.0,1.0
+ATMs,678,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Route Matadi meteo ,USD,2,2.0,
+ATMs,679,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Route Matadi lalou,USD,1,1.0,
+ATMs,680,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Route Matadi ,USD,1,1.0,
+ATMs,681,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Route Matadi pigeon ,USD,1,1.0,
+ATMs,682,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Brikin ,USD,2,2.0,
+ATMs,683,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Ozone suka mur ,USD,2,2.0,
+ATMs,684,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Nzela mayo en face de Shani metal ,USD,2,2.0,
+ATMs,685,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Joli parc ,USD CDF,3,2.0,1.0
+ATMs,686,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Monishop ,USD,2,2.0,
+ATMs,687,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Hyper marché GG mart ,USD,1,1.0,
+ATMs,688,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Avenue kasavubu/bisengo,USD CDF,2,2.0,
+ATMs,689,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Station Total Rtnc,USD CDF,2,2.0,
+ATMs,690,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Nyangwé,USD CDF,2,2.0,
+ATMs,691,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Fleuve Congo Hôtel,USD,1,1.0,
+ATMs,692,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Sultani Hotel,USD,1,1.0,
+ATMs,693,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Scpt blvd 30juin,USD,1,1.0,
+ATMs,694,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Col.Mondjiba Show buzz,USD CDF,2,2.0,
+ATMs,695,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Place royal,USD CDF,2,2.0,
+ATMs,696,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Des aviateurs,USD CDF,8,4.0,4.0
+ATMs,697,Equity BCDC,EQUITY BCDC,True,Kinshasa,Kinshasa,Léon Galeries,USD CDF,2,2.0,
+ATMs,698,TMB,TMB,True,Kinshasa,Kinshasa,En face du rond-point UPN,USD CDF,2,1.0,1.0
+ATMs,699,TMB,TMB,True,Kinshasa,Kinshasa,Lemba terminus,USD CDF,2,1.0,1.0
+ATMs,700,TMB,TMB,True,Kinshasa,Kinshasa,"Av/flambo
+Beau marché",USD CDF,2,1.0,1.0
+ATMs,701,TMB,TMB,True,Kinshasa,Kinshasa,Entrée Ndjili quartier 1,USD CDF,2,1.0,1.0
+ATMs,702,TMB,TMB,True,Kinshasa,Kinshasa,Intendance ,USD CDF,1,1.0,
+ATMs,703,TMB,TMB,True,Kinshasa,Kinshasa,Av victoire à côté de EquityBCDC victoire en diagonale du supermarché Méga mart,USD CDF,2,1.0,1.0
+ATMs,704,TMB,TMB,True,Kinshasa,Kinshasa,Mateté Tomba Marche,USD CDF,2,1.0,1.0
+ATMs,705,TMB,TMB,True,Kinshasa,Kinshasa,Avenue victoire/place des artistes,USD CDF,2,1.0,1.0
+ATMs,706,TMB,TMB,True,Kinshasa,Kinshasa,Hôtel de ville,USD CDF,2,1.0,1.0
+ATMs,707,TMB,TMB,True,Kinshasa,Kinshasa,Memling,USD CDF,1,1.0,
+ATMs,708,TMB,TMB,True,Kinshasa,Kinshasa,"Kinshasa - Siège 1,",USD CDF,2,1.0,1.0
+ATMs,709,TMB,TMB,True,Kinshasa,Kinshasa," 31, avenue de la Gombe - Gombe 081 893 6724 ATM ( ex. Hyper Psaro",USD CDF,2,1.0,1.0
+ATMs,710,TMB,TMB,True,Kinshasa,Kinshasa, Pullman Hôtel ,USD,1,1.0,
+ATMs,711,TMB,TMB,True,Kinshasa,Kinshasa,Fleuve Congo Hôtel,USD,1,1.0,
+ATMs,712,TMB,TMB,True,Kinshasa,Kinshasa," 5, chemin des Trèfles - Place Commerciale - Ngaliema 081 710 5000 ATM ",USD CDF,1,1.0,
+ATMs,713,TMB,TMB,True,Kinshasa,Kinshasa," 278, avenue Lubumbashi - Adoula - Bandalungwa 082 589 8987 ATM",USD CDF,2,1.0,1.0
+ATMs,714,TMB,TMB,True,Kinshasa,Kinshasa,"2, avenue de la Libération - Binza UPN - Ngaliema 081 710 1891 ATM ",USD CDF,1,1.0,
+ATMs,715,TMB,TMB,True,Kinshasa,Kinshasa,Kitea Limete,USD CDF,1,1.0,1.0
+ATMs,716,TMB,TMB,True,Lubumbashi,Haut-Katanga, Lubumbashi - Siège social,USD CDF,2,1.0,1.0
+ATMs,717,TMB,TMB,True,Lubumbashi,Haut-Katanga,Moero ,USD,1,1.0,
+ATMs,718,TMB,TMB,True,Lubumbashi,Haut-Katanga," 786, avenue Lomami - Centre ville 099 300 8010 ATM ",USD,1,1.0,
+ATMs,719,TMB,TMB,True,Lubumbashi,Haut-Katanga," - Exclusivement 975, avenue Kilela-Balanda - Kimbwambwa 097 001 1207 ATM ",USD CDF,2,1.0,1.0
+ATMs,720,TMB,TMB,True,Lubumbashi,Haut-Katanga,"5415, chaussée de Kasenga - Ruashi 097 001 1224 ATM",USD,1,1.0,
+ATMs,721,TMB,TMB,True,Lubumbashi,Haut-Katanga," 1, avenue Luvungi - Kampemba 097 606 0977 ATM ",USD,1,1.0,
+ATMs,722,TMB,TMB,True,Lubumbashi,Haut-Katanga,Grand Karavia,USD,1,1.0,
+ATMs,723,TMB,TMB,True,Lubumbashi,Haut-Katanga,"20, avenue Mukuntu - Golf Plateau Karavia - Annexe 081 709 9937 ATM ",USD,1,1.0,
+ATMs,724,TMB,TMB,True,Lubumbashi,Haut-Katanga,Avenue sendwe en face de la Rawbank direction générale ,USD ,1,1.0,
+ATMs,725,TMB,TMB,True,Lubumbashi,Haut-Katanga,Avenue mulongo dans le bâtiment Hôtel upemba ,USD,1,1.0,
+ATMs,726,TMB,TMB,True,Lubumbashi,Haut-Katanga,Avenue sendwe après le bureau de l'udps en face du ministère des finances ,USD,1,1.0,
+ATMs,727,TMB,TMB,True,Lubumbashi,Haut-Katanga,av chaussée  bel air  ref batiment  jambo  mart ,USD,1,1.0,
+ATMs,728,TMB,TMB,True,Kasumbalesa,Haut-Katanga,"1, route Nationale, avenue Lubumbashi (Site Guichet Unique DGDA) 082 911 0425 ATM ",USD CDF,1,1.0,1.0
+ATMs,729,TMB,TMB,True,Likasi,Haut-Katanga," 30/32, avenue Lumumba - Centre ville 097 001 1142 ATM",USD CDF,1,1.0,1.0
+ATMs,730,TMB,TMB,True,Bunia,Ituri,"177, boulevard de la Libération - Lumumba 081 710 1889 ATM",USD CDF,1,1.0,1.0
+ATMs,731,TMB,TMB,True,Kenge,Kwango,Boulevard Lumumba - Masikita 081 710 1890 ATM ,USD CDF,2,1.0,1.0
+ATMs,732,TMB,TMB,True,Boma,Kongo Central," 24, quai du Commerce - Nzadi 081 706 7835 ATM ",USD CDF,1,1.0,
+ATMs,733,TMB,TMB,True,Lufu,Kongo Central, Poste frontalier de Lufu - Songololo 082 281 3362 ATM,USD CDF,1,1.0,
+ATMs,734,TMB,TMB,True,Matadi,Kongo Central," 5, avenue Vivi - Ville basse 081 200 0022 ATM ",USD CDF,1,,
+ATMs,735,TMB,TMB,True,Muanda,Kongo Central," 25/01, avenue du Commerce - Océan 081 200 0015 ATM",USD CDF,2,1.0,1.0
+ATMs,736,TMB,TMB,True,Bandundu,Kwilu,"14, avenue du Parc - Basoko 081 200 0027 ATM ",USD CDF,1,1.0,1.0
+ATMs,737,TMB,TMB,True,Kikwit,Kwilu," 6994, boulevard National - Lunia - Lukolela 081 706 7826 ATM",USD CDF,1,1.0,
+ATMs,738,TMB,TMB,True,Gemena,Sud-Ubangi,"161, avenue Mobutu - Centre ville 081 706 8021 ATM",USD CDF,1,1.0,
+ATMs,739,TMB,TMB,True,Fungurume,Lualaba,Route Kolwezi 099 300 8140 ATM ,USD,1,1.0,
+ATMs,740,TMB,TMB,True,Kolwezi,Lualaba,"113, avenue Kamba - Dilala 099 300 8110 ATM ",USD CDF,2,1.0,1.0
+ATMs,741,TMB,TMB,True,Kolwezi-Palm Center,Lualaba,"2260, Avenue Laurent Désiré Kabila - Manika 081 020 4293 ATM ",USD,1,1.0,
+ATMs,742,TMB,TMB,True,Uvira,Sud-Kivu,"1, avenue du Congo - Kimanga 081 710 1886 ATM ",USD,1,1.0,
+ATMs,743,TMB,TMB,True,Bukavu,Sud-Kivu,Place du 24,USD CDF,2,1.0,1.0
+ATMs,744,TMB,TMB,True,Bukavu,Sud-Kivu,Mairie   Bukavu ,USD CDF,1,1.0,1.0
+ATMs,745,TMB,TMB,True,Bukavu,Sud-Kivu,Panzi / à côté de l'hôpital général de référence de panzi,USD CDF,1,1.0,
+ATMs,746,TMB,TMB,True,Goma,Nord-Kivu,"20, avenue Karisimbi - Les Volcans 081 993 7026 ATM ",USD,1,1.0,
+ATMs,747,TMB,TMB,True,Goma-Ihusi,Nord-Kivu, Avenue Vanny Bishweka - Boulevard Kanyamuhanga - Les Volcans 081 200 0023 ATM ,USD,1,1.0,
+ATMs,748,TMB,TMB,True,Goma-Jambo Safari,Nord-Kivu,"360, avenue Walikale - Les Volcans 081 830 9820 ATM",USD,1,1.0,
+ATMs,749,TMB,TMB,True,Goma-Mairie,Nord-Kivu," 23, avenue Karisimbi - Mikeno 081 707 4990 ATM",USD,1,1.0,
+ATMs,750,TMB,TMB,True,Goma-Grande Barrière,Nord-Kivu,"4606, avenue Corniche - Grande Barrière - Les Volcans 082 008 3565 ATM",USD,1,1.0,
+ATMs,751,TMB,TMB,True,Logu,Nord-Kivu,Site Alphamin Bisié Mining - Walikale 082 850 4124 ATM ,USD,1,1.0,

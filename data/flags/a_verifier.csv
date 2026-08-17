@@ -1,0 +1,34 @@
+﻿source_feuille,banque,raison,detail
+COMPTES BANCAIRES,Equity BCDC,Devise du dépôt minimum incertaine (texte vs colonne Devise),1$
+COMPTES BANCAIRES,TMB,Devise du dépôt minimum incertaine (texte vs colonne Devise),Montant facultatif
+COMPTES BANCAIRES,TMB,Devise du dépôt minimum incertaine (texte vs colonne Devise),Montant facultatif
+COMPTES BANCAIRES,CRDB Bank,Devise du dépôt minimum incertaine (texte vs colonne Devise),Ne dispose pas de cette offre
+COMPTES BANCAIRES,TMB,Devise du dépôt minimum incertaine (texte vs colonne Devise),Montant facultatif
+COMPTES BANCAIRES,Access Bank,Segment client atypique (ex: compte 'Entreprise' pour une personne physique),Entreprise
+CARTES BANCAIRES,Access Bank,Devise du prix de la carte incertaine,Gratuit
+CARTES BANCAIRES,BOA,Devise du prix de la carte incertaine,15$
+CARTES BANCAIRES,BOA,Devise du prix de la carte incertaine,15$
+CARTES BANCAIRES,BOA,Devise du prix de la carte incertaine,67 500 CDF
+CARTES BANCAIRES,CRDB Bank,Devise du prix de la carte incertaine,12$
+CARTES BANCAIRES,First Bank DRC,Devise du prix de la carte incertaine,"5,8$"
+CARTES BANCAIRES,Rawbank,Devise du prix de la carte incertaine,15$ ou equivalent en CDF au taux du jour
+CARTES BANCAIRES,Rawbank,Devise du prix de la carte incertaine,75 EUR
+CARTES BANCAIRES,Rawbank,Devise du prix de la carte incertaine,200 CNY
+CARTES BANCAIRES,Sofibanque,Devise du prix de la carte incertaine,Gratuit
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,42.750 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,67.000 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,51.250 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,51.300 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,102 500 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,615.000
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,129.400 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,113.225 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,285.000 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,285.000 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,512.500 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,512.500 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,615.000 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,51.250 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,51.250 CDF
+CARTES BANCAIRES,TMB,Devise du prix de la carte incertaine,Gratuit
+CREDITS P.M,Ecobank,"Le texte du taux évoque une couverture/valeur, pas forcément un taux d'intérêt",Peut couvrir jusqu'à 70–90% du coût selon filiale

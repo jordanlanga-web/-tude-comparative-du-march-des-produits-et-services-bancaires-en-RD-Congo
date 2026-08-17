@@ -1,0 +1,16 @@
+﻿source_feuille,source_ligne,banque,banque_brut,banque_alias_reconnu,nb_canaux_digitaux,Application Mobile,Online Banking,SMS Bank,Chats,USSD,Solution Agency Banking,Application Mobile_dispo,Online Banking_dispo,SMS Bank_dispo,Chats_dispo,USSD_dispo,Solution Agency Banking_dispo
+PORTEFEUILLE ELECTRONIQUE,2,Access Bank,Access Bank,True,6,Access More,Access Online Banking,OK,Access WhatsApp Banking ,* 450#,Access Cash,True,True,True,True,True,True
+PORTEFEUILLE ELECTRONIQUE,3,Afriland First Bank,Afriland First Bank,True,3,E-First,E-First,OK,,,,True,True,True,False,False,False
+PORTEFEUILLE ELECTRONIQUE,4,BGFI Bank,BGFI Bank,True,4,RAKA Cash,"BGFI Online, BGFI Cash Management",OK,,,Rakka Cash,True,True,True,False,False,True
+PORTEFEUILLE ELECTRONIQUE,5,BOA,BOA,True,4,"My BOA, ",BOA Web,OK,,*144*1#,,True,True,True,False,True,False
+PORTEFEUILLE ELECTRONIQUE,6,Citi Bank,Citi,True,2,,Citi Direct,OK,,,,False,True,True,False,False,False
+PORTEFEUILLE ELECTRONIQUE,7,CRDB Bank,CRDB Bank,True,4,Simbanking,Online Banking ,OK,,,CRDB Cash Direct,True,True,True,False,False,True
+PORTEFEUILLE ELECTRONIQUE,8,Ecobank,Ecobank,True,6,Ecobank Mobile,"Ecobank Online, Omni lite, Omni plus , ECOBANK PAY",OK,Rafiki ,*4326#,X point Express,True,True,True,True,True,True
+PORTEFEUILLE ELECTRONIQUE,9,Equity BCDC,EquityBCDC,True,6,EquityBCDC Mobile,"Equity Online for Business, EquityBCDC Internet Banking",OK,"Eazzy Telegram, Eazzy Whatsapp",*42O#,Equity BCDC Express,True,True,True,True,True,True
+PORTEFEUILLE ELECTRONIQUE,10,First Bank DRC,First Bank DRC,True,6,First Bank DRC Mobile,First Online,OK,Fibani ,*426#,FirstMonie,True,True,True,True,True,True
+PORTEFEUILLE ELECTRONIQUE,11,Rawbank,Rawbank,True,6,Illico cash,Rawbank Onlne,OK,"Rawbot, WhatsApp Banking ",*243#,Illico cash,True,True,True,True,True,True
+PORTEFEUILLE ELECTRONIQUE,12,Sofibanque,Sofibanque ,True,4,Yaka ,Internet Banking,OK,Sofi chat ( WhatsApp Banking ),,,True,True,True,True,False,False
+PORTEFEUILLE ELECTRONIQUE,13,Solidaire Banque,Solidaire SA,True,2,,E-Banking,OK,,,,False,True,True,False,False,False
+PORTEFEUILLE ELECTRONIQUE,14,Standard Bank,Standard Bank DRC,True,3,Standard Bank App ,Ways to Bank (Internet Banking) :Online/eBaking Corporate,OK,,,,True,True,True,False,False,False
+PORTEFEUILLE ELECTRONIQUE,15,TMB,TMB,True,4,Pepele Mobile,TMB NetBank,OK,,,Pepele Mobile ,True,True,True,False,False,True
+PORTEFEUILLE ELECTRONIQUE,16,UBA,UBA,True,6,UBA Mobile Banking,UBA Online Banking Service; UBA MONI Agent,OK,Leo,* 494#,UBA Money,True,True,True,True,True,True
